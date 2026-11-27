@@ -13,12 +13,12 @@ namespace Content.Server._Harmony.ImmovableRod.Systems;
 /// <summary>
 /// Harmony-side immovable rod deflection for entities marked with <see cref="RodIndestructibleComponent"/>.
 /// </summary>
-public sealed class RodIndestructibleSystem : EntitySystem
+public sealed partial class RodIndestructibleSystem : EntitySystem
 {
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly PopupSystem _popup = default!;
-    [Dependency] private readonly SharedPhysicsSystem _physics = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private PopupSystem _popup = default!;
+    [Dependency] private SharedPhysicsSystem _physics = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
 
     public bool TryBounceRod(EntityUid uid, ref StartCollideEvent args)
     {

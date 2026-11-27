@@ -1,5 +1,4 @@
 using Robust.Shared.GameObjects;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 
 namespace Content.Server._Harmony.ImmovableRod.Components;
 
@@ -18,7 +17,7 @@ public sealed partial class RodIndestructibleComponent : Component
     /// <summary>
     /// Prevents repeated bounce handling while the rod is still separating.
     /// </summary>
-    [DataField("bounceCooldown", customTypeSerializer: typeof(TimeOffsetSerializer))]
+    [DataField("bounceCooldown")]
     public TimeSpan BounceCooldown = TimeSpan.FromSeconds(0.12f);
 
     public EntityUid? LastRod;
