@@ -4,26 +4,26 @@
 *                                                   @KeldWolf @FluffMe @youtissoum @DDeegan @gruesomegray
 
 # C# code
-/Content.*/                                         @KeldWolf @FluffMe @youtissoum @DDeegan
+/Content.*/                                         @KeldWolf @FluffMe @youtissoum @DDeegan @dragydevi
 
 # YML files
 /Resources/*.yml                                    @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @dragydevi @TheFlyingSentry
 /Resources/**/*.yml                                 @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @dragydevi @TheFlyingSentry
 
 # FTL files
-/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13
+/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @whythelettuce
 
 # Server info and rules
-/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @DDeegan
+/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @DDeegan @whythelettuce
 
 # Sprites
-/Resources/Textures/                                @KeldWolf @FluffMe @youtissoum
+/Resources/Textures/                                @KeldWolf @FluffMe @youtissoum @DDeegan
 
 # Lobby art and music
-/Resources/Audio/Lobby/                             @KeldWolf
-/Resources/Audio/_Harmony/Lobby/                    @KeldWolf
-/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe
-/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe
+/Resources/Audio/Lobby/                             @KeldWolf @whythelettuce
+/Resources/Audio/_Harmony/Lobby/                    @KeldWolf @whythelettuce
+/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe @whythelettuce
+/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe @whythelettuce
 
 # Maps
 /Resources/Maps/                                    @raccoonio @luckyshotpictures @whythelettuce
