@@ -11,19 +11,19 @@
 /Resources/**/*.yml                                 @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @dragydevi @TheFlyingSentry
 
 # FTL files
-/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @whythelettuce
+/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13 @whythelettuce @dragydevi
 
 # Server info and rules
-/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @DDeegan @whythelettuce
+/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @DDeegan @whythelettuce @dragydevi
 
 # Sprites
 /Resources/Textures/                                @KeldWolf @FluffMe @youtissoum @DDeegan
 
 # Lobby art and music
-/Resources/Audio/Lobby/                             @KeldWolf @whythelettuce
-/Resources/Audio/_Harmony/Lobby/                    @KeldWolf @whythelettuce
-/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe @whythelettuce
-/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe @whythelettuce
+/Resources/Audio/Lobby/                             @KeldWolf @whythelettuce @dragydevi
+/Resources/Audio/_Harmony/Lobby/                    @KeldWolf @whythelettuce @dragydevi
+/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe @whythelettuce @dragydevi
+/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe @whythelettuce @dragydevi
 
 # Maps
 /Resources/Maps/                                    @raccoonio @luckyshotpictures @whythelettuce
