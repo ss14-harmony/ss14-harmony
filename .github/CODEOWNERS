@@ -7,14 +7,14 @@
 /Content.*/                                         @KeldWolf @FluffMe @youtissoum @DDeegan
 
 # YML files
-/Resources/*.yml                                    @KeldWolf @FluffMe @youtissoum @DDeegan @Zap527 @kleinerstation13
-/Resources/**/*.yml                                 @KeldWolf @FluffMe @youtissoum @DDeegan @Zap527 @kleinerstation13
+/Resources/*.yml                                    @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13
+/Resources/**/*.yml                                 @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13
 
 # FTL files
-/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @Zap527 @kleinerstation13
+/Resources/Locale                                   @KeldWolf @FluffMe @youtissoum @DDeegan @kleinerstation13
 
 # Server info and rules
-/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @Zap527 @DDeegan
+/Resources/ServerInfo                               @KeldWolf @FluffMe @youtissoum @DDeegan
 
 # Sprites
 /Resources/Textures/                                @KeldWolf @FluffMe @youtissoum
@@ -22,8 +22,8 @@
 # Lobby art and music
 /Resources/Audio/Lobby/                             @KeldWolf
 /Resources/Audio/_Harmony/Lobby/                    @KeldWolf
-/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe 
-/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe 
+/Resources/Textures/LobbyScreens/                   @KeldWolf @FluffMe
+/Resources/Textures/_Harmony/LobbyScreens/          @KeldWolf @FluffMe
 
 # Maps
 /Resources/Maps/                                    @raccoonio @luckyshotpictures @whythelettuce
