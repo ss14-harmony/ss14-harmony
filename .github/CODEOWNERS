@@ -1,7 +1,7 @@
 # Last match in file takes precedence.
 
 # Everything
-*                                                   @KeldWolf @FluffMe @youtissoum @DDeegan @gruesomegray
+*                                                   @KeldWolf @FluffMe @youtissoum @DDeegan
 
 # C# code
 /Content.*/                                         @KeldWolf @FluffMe @youtissoum @DDeegan @dragydevi
