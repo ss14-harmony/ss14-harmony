@@ -20,6 +20,9 @@
   - type: SpaceGarbage
   - type: StaticPrice
     price: 0
+  - type: Tag
+    tags:
+    - Ingredient
 
 # Packets
 
@@ -48,7 +51,7 @@
   # Well its fixed now, but I want to share my pain.
   - type: Solution
     solution:
-      maxVol: 1 # Cheap
+      maxVol: 15 #Cheap - Harmony Change - from 1 to 15
   - type: SolutionTransfer
     maxTransferAmount: 1
   - type: Sprite
@@ -94,7 +97,7 @@
     solution:
       reagents:
       - ReagentId: Astrotame
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Sprite
     layers:
       - state: packet-trans-2
@@ -120,7 +123,7 @@
     solution:
       reagents:
       - ReagentId: BbqSauce
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-bbq
   - type: Appearance
@@ -138,7 +141,7 @@
     solution:
       reagents:
       - ReagentId: Cornoil
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-cornoil
   - type: Appearance
@@ -156,7 +159,7 @@
     solution:
       reagents:
       - ReagentId: Coldsauce
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-frostoil
   - type: Appearance
@@ -174,7 +177,7 @@
     solution:
       reagents:
       - ReagentId: HorseradishSauce
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-greygoo
   - type: Appearance
@@ -192,7 +195,7 @@
     solution:
       reagents:
       - ReagentId: Hotsauce
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-hotsauce
   - type: Appearance
@@ -210,7 +213,7 @@
     solution:
       reagents:
       - ReagentId: Ketchup
-        Quantity: 1
+        Quantity: 15 # Harmony Change - From 1 to 15
   - type: Sprite
   - type: Icon
     state: packet-ketchup
@@ -229,7 +232,7 @@
     solution:
       reagents:
       - ReagentId: Mustard
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-mustard
   - type: Appearance
@@ -247,7 +250,7 @@
     solution:
       reagents:
       - ReagentId: Blackpepper
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-pepper
   - type: Appearance
@@ -265,7 +268,7 @@
     solution:
       reagents:
       - ReagentId: TableSalt
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Sprite
     layers:
       - state: packet-solid-2
@@ -292,7 +295,7 @@
     solution:
       reagents:
       - ReagentId: Soysauce
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-soysauce
   - type: Appearance
@@ -310,7 +313,7 @@
     solution:
       reagents:
       - ReagentId: Sugar
-        Quantity: 1
+        Quantity: 15 #Harmony Change - From 1 to 15
   - type: Icon
     state: packet-sugar
   - type: Appearance
@@ -387,6 +390,7 @@
   - type: Tag
     tags:
       - Coldsauce
+      - Ingredient
 
 - type: entity
   parent: BaseFoodCondimentBottle
@@ -411,7 +415,8 @@
     state: bottle-enzyme
   - type: Tag
     tags:
-      - Enzyme
+    - Enzyme
+    - Ingredient
 
 - type: entity
   parent: BaseFoodCondimentBottle
@@ -458,7 +463,8 @@
     state: bottle-hotsauce
   - type: Tag
     tags:
-      - Hotsauce
+    - Hotsauce
+    - Ingredient
 
 - type: entity
   parent: BaseFoodCondimentBottle
@@ -483,7 +489,8 @@
     state: bottle-ketchup
   - type: Tag
     tags:
-      - Ketchup
+    - Ingredient
+    - Ketchup
 
 - type: entity
   parent: BaseFoodCondimentBottle
@@ -509,7 +516,8 @@
     state: bottle-ketchup
   - type: Tag
     tags:
-      - BBQsauce
+    - BBQsauce
+    - Ingredient
 
 # Shakers
 
@@ -569,7 +577,8 @@
     state: shaker-salt
   - type: Tag
     tags:
-      - SaltShaker
+    - Ingredient
+    - SaltShaker
 
 - type: entity
   parent: BaseFoodShaker
@@ -588,4 +597,5 @@
     state: shaker-pepper
   - type: Tag
     tags:
-      - PepperShaker
+    - Ingredient
+    - PepperShaker
