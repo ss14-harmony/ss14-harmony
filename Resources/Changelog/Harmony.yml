@@ -1,18 +1,4 @@
 ﻿Entries:
-- author: spanky-spanky
-  changes:
-  - message: Add Man of Weh poster, by eli_sarek.
-    type: Add
-  id: 59
-  time: '2024-09-16T23:48:12.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/59
-- author: spanky-spanky
-  changes:
-  - message: Second round of Harmony updates to Omega, mainly featuring a TEG.
-    type: Tweak
-  id: 60
-  time: '2024-09-17T06:28:34.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/60
 - author: DieselMohawk
   changes:
   - message: Rat King is now a Solo Antag.
@@ -3794,3 +3780,17 @@
   id: 1456
   time: '2026-12-08T02:28:26.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1501
+- author: TheFlyingSentry
+  changes:
+  - message: Syndiroaches are now antagonists!
+    type: Fix
+  id: 1457
+  time: '2026-12-08T03:56:56.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1555
+- author: Rhap50dy
+  changes:
+  - message: eeps no longer appear as a team antagonist.
+    type: Fix
+  id: 1458
+  time: '2026-12-08T03:57:00.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1532
