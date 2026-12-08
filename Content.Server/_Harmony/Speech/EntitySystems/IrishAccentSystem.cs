@@ -6,27 +6,15 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Harmony.Speech.EntitySystems;
 
-public sealed partial class IrishAccentSystem : EntitySystem
+public sealed partial class IrishAccentSystem : RelayAccentSystem<IrishAccentComponent>
 {
     [Dependency] private ReplacementAccentSystem _replacement = default!;
 
     private static readonly ProtoId<ReplacementAccentPrototype> AccentName = new("irish");
 
-    public override void Initialize()
-    {
-        base.Initialize();
-
-        SubscribeLocalEvent<IrishAccentComponent, AccentGetEvent>(OnAccentGet);
-    }
-
     // converts left word when typed into the right word. For example typing you becomes ye.
-    public string Accentuate(string message)
+    public override string Accentuate(string message, Entity<IrishAccentComponent>? entity = null)
     {
         return _replacement.ApplyReplacements(message, AccentName);
-    }
-
-    private void OnAccentGet(Entity<IrishAccentComponent> entity, ref AccentGetEvent args)
-    {
-        args.Message = Accentuate(args.Message);
     }
 }
