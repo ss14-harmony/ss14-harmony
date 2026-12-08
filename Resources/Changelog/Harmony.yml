@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: jack-thedragon95
-  changes:
-  - message: Added "Purplicious" HUD theme. PURPLE!
-    type: Add
-  id: 65
-  time: '2024-09-22T02:10:50.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/65
 - author: spanky-spanky
   changes:
   - message: Removed Spanky's beta of refined Omega due to changes being merged upstream.
@@ -3792,3 +3785,13 @@
   id: 1462
   time: '2026-12-08T14:53:20.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1510
+- author: daseiinn
+  changes:
+  - message: Added a very small chance that the Mallet of Malice will deal 200 blunt
+      randomly
+    type: Tweak
+  - message: Mallet of Malice will no longer be easily disarm-able like toys can be.
+    type: Tweak
+  id: 1463
+  time: '2026-12-08T15:07:58.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1503
