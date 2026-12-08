@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Added "The Floodlight" poster by sevount.
-    type: Add
-  id: 64
-  time: '2024-09-21T05:16:17.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/64
 - author: jack-thedragon95
   changes:
   - message: Added "Purplicious" HUD theme. PURPLE!
@@ -3792,3 +3785,10 @@
   id: 1461
   time: '2026-12-08T10:18:57.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1558
+- author: TheFlyingSentry
+  changes:
+  - message: Staff of Animation's lemmings now do 5 blunt damage.
+    type: Tweak
+  id: 1462
+  time: '2026-12-08T14:53:20.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1510
