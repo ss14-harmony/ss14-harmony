@@ -3,7 +3,6 @@ using Content.Shared.Speech.EntitySystems; // Harmony change, update to Shared
 using Content.Server._Latestation.Speech.Components;
 using Robust.Shared.Random;
 using System.Linq;
-using Content.Shared.Speech.EntitySystems;
 
 namespace Content.Server._Latestation.Speech.EntitySystems;
 

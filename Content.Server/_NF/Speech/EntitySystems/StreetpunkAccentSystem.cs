@@ -1,7 +1,6 @@
 using Content.Server._NF.Speech.Components;
 using Content.Shared.Speech.EntitySystems; // Harmony change, update to Shared
 using System.Text.RegularExpressions;
-using Content.Shared.Speech.EntitySystems;
 
 namespace Content.Server._NF.Speech.EntitySystems;
 

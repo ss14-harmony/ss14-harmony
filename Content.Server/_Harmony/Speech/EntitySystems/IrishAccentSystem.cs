@@ -2,7 +2,6 @@ using Content.Server._Harmony.Speech.Components;
 using Content.Shared.Speech.EntitySystems;
 using Content.Shared.Speech.Prototypes;
 using Content.Shared.Speech;
-using Content.Shared.Speech.EntitySystems;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server._Harmony.Speech.EntitySystems;
