@@ -382,7 +382,7 @@ public sealed partial class RCDSystem : EntitySystem
             case RcdMode.ConstructObject:
                 return IsConstructionLocationValid(uid, component, gridUid, mapGrid, tile, position, direction, user, popMsgs);
             case RcdMode.Deconstruct:
-                return IsDeconstructionStillValid(uid, tile, target, user, popMsgs);
+                return IsDeconstructionStillValid(uid, tile, target, user, component.IsRpd, popMsgs);
         }
 
         return false;
@@ -529,7 +529,7 @@ public sealed partial class RCDSystem : EntitySystem
         return true;
     }
 
-    private bool IsDeconstructionStillValid(EntityUid uid, TileRef tile, EntityUid? target, EntityUid user, bool popMsgs = true)
+    private bool IsDeconstructionStillValid(EntityUid uid, TileRef tile, EntityUid? target, EntityUid user, bool isRpd = false, bool popMsgs = true)
     {
         // Attempt to deconstruct a floor tile
         if (target == null)
@@ -551,6 +551,15 @@ public sealed partial class RCDSystem : EntitySystem
 
                 return false;
             }
+            // Start of Harmony Changes: RPD Check
+            if (isRpd)
+            {
+                if (popMsgs)
+                    _popup.PopupEntity(Loc.GetString("rcd-component-deconstruct-target-not-on-whitelist-message"), uid, user);
+
+                return false;
+            }
+            // End of Harmony Changes
 
             // The tile cannot be destroyed
             var tileDef = _turf.GetContentTileDefinition(tile);
@@ -568,7 +577,7 @@ public sealed partial class RCDSystem : EntitySystem
         else
         {
             // The object is not in the whitelist
-            if (!TryComp<RCDDeconstructableComponent>(target, out var deconstructible) || !deconstructible.Deconstructable)
+            if (!TryComp<RCDDeconstructableComponent>(target, out var deconstructible) || !(deconstructible.Deconstructable && deconstructible.RpdDeconstructable == isRpd)) // Harmony change: Added isRPD and RPD destructible check
             {
                 if (popMsgs)
                     _popup.PopupEntity(Loc.GetString("rcd-component-deconstruct-target-not-on-whitelist-message"), uid, user);
