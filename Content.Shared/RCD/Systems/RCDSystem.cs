@@ -382,7 +382,7 @@ public sealed partial class RCDSystem : EntitySystem
             case RcdMode.ConstructObject:
                 return IsConstructionLocationValid(uid, component, gridUid, mapGrid, tile, position, direction, user, popMsgs);
             case RcdMode.Deconstruct:
-                return IsDeconstructionStillValid(uid, tile, target, user, component.IsRpd, popMsgs);
+                return IsDeconstructionStillValid(uid, tile, target, user, component.IsRpd, popMsgs); // Harmony Change: Added isRPD
         }
 
         return false;
@@ -529,7 +529,7 @@ public sealed partial class RCDSystem : EntitySystem
         return true;
     }
 
-    private bool IsDeconstructionStillValid(EntityUid uid, TileRef tile, EntityUid? target, EntityUid user, bool isRpd = false, bool popMsgs = true)
+    private bool IsDeconstructionStillValid(EntityUid uid, TileRef tile, EntityUid? target, EntityUid user, bool isRpd = false, bool popMsgs = true) // Harmony Change: Added isRPD
     {
         // Attempt to deconstruct a floor tile
         if (target == null)
