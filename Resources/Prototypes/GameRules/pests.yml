@@ -73,11 +73,10 @@
     weight: 3
     duration: 20
     minimumPlayers: 1
-  - type: VentHordeRule # Harmony Change: VentCrittersRule -> VentHordeRule
-    table: !type:GroupSelector
-      rolls: 1, 1 # it's a weird way of doing it but we only want the one dragon
-      children:
-      - id: SpawnPointGhostMiniDragon
+  - type: VentCrittersRule
+    specialEntries: # Harmony change: Entries -> specialEntries
+    - id: SpawnPointGhostMiniDragon
+      prob: 0.001 # Harmony Change: guaranteed to .1%
 # Funky End
 
 - type: entity
