@@ -4,7 +4,7 @@ meta:
   engineVersion: 294.0.4
   forkId: ""
   forkVersion: ""
-  time: 12/07/2026 09:44:57
+  time: 12/10/2026 01:19:28
   entityCount: 9993
 maps:
 - 1
@@ -12,7 +12,6 @@ grids:
 - 2
 orphans: []
 nullspace:
-- 9790
 - 9802
 - 9827
 - 9873
@@ -20,6 +19,7 @@ nullspace:
 - 9928
 - 9930
 - 9960
+- 9970
 - 9977
 - 9979
 - 9980
@@ -1234,7 +1234,6 @@ entities:
     - type: GridSplitNode
     - type: ChunkContainer
       chunkEntities:
-      - 9790
       - 9802
       - 9827
       - 9873
@@ -1242,6 +1241,7 @@ entities:
       - 9928
       - 9930
       - 9960
+      - 9970
       - 9977
       - 9979
       - 9980
@@ -3251,13 +3251,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -2.5,14.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 227
     components:
     - type: MetaData
@@ -3265,13 +3258,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 32.5,5.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 228
     components:
     - type: MetaData
@@ -3279,13 +3265,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 24.5,4.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 229
     components:
     - type: MetaData
@@ -3293,13 +3272,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 25.5,-0.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 230
     components:
     - type: MetaData
@@ -3307,13 +3279,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 24.5,17.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 232
     components:
     - type: MetaData
@@ -3321,10 +3286,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -12.5,17.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 233
     components:
     - type: MetaData
@@ -3332,13 +3293,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 2.5,-10.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 234
     components:
     - type: MetaData
@@ -3346,13 +3300,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 13.5,0.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 235
     components:
     - type: MetaData
@@ -3360,13 +3307,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 17.5,-13.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 236
     components:
     - type: MetaData
@@ -3375,13 +3315,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -13.5,3.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 237
     components:
     - type: MetaData
@@ -3389,10 +3322,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -24.5,-11.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 238
     components:
     - type: MetaData
@@ -3400,13 +3329,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -24.5,-17.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 239
     components:
     - type: MetaData
@@ -3415,13 +3337,6 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 29.5,6.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 240
     components:
     - type: MetaData
@@ -3430,10 +3345,6 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -24.5,18.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 241
     components:
     - type: MetaData
@@ -3441,10 +3352,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -30.5,18.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 243
     components:
     - type: MetaData
@@ -3452,10 +3359,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -34.5,-8.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
   - uid: 248
     components:
     - type: MetaData
@@ -3464,13 +3367,13 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 4.5,14.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 50000
-    - type: Fixtures
-      fixtures: {}
+  - uid: 250
+    components:
+    - type: MetaData
+      name: Arrivals APC
+    - type: Transform
+      parent: 2
+      pos: 20.5,29.5
   - uid: 691
     components:
     - type: MetaData
@@ -3560,22 +3463,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -33.467915,-0.3838637
-- proto: APCHyperCapacity
-  entities:
-  - uid: 250
-    components:
-    - type: MetaData
-      name: Arrivals APC
-    - type: Transform
-      parent: 2
-      pos: 20.5,29.5
-    - type: AccessReader
-      accessListsOriginal:
-      - - Engineering
-    - type: BatterySelfRecharger
-      autoRechargeRate: 200000
-    - type: Fixtures
-      fixtures: {}
 - proto: AppraisalTool
   entities:
   - uid: 6775
@@ -20053,7 +19940,7 @@ entities:
       pos: 24.514904,-21.391754
 - proto: ChunkEntity
   entities:
-  - uid: 9790
+  - uid: 9802
     components:
     - type: ChunkEntity
       root: 2
@@ -20182,7 +20069,7 @@ entities:
             149: -42,20
             150: -43,20
             151: -44,20
-  - uid: 9802
+  - uid: 9827
     components:
     - type: ChunkEntity
       root: 2
@@ -20393,7 +20280,7 @@ entities:
           decals:
             1192: -32,2
             1231: -32,6
-  - uid: 9827
+  - uid: 9873
     components:
     - type: ChunkEntity
       root: 2
@@ -20510,7 +20397,7 @@ entities:
             0: 28,6
             1: 27,6
             2: 26,6
-  - uid: 9873
+  - uid: 9915
     components:
     - type: ChunkEntity
       root: 2
@@ -20645,7 +20532,7 @@ entities:
             769: 0,26
             854: 0,27
             855: 0,28
-  - uid: 9915
+  - uid: 9928
     components:
     - type: ChunkEntity
       root: 2
@@ -20930,7 +20817,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             1060: 0,15
-  - uid: 9928
+  - uid: 9930
     components:
     - type: ChunkEntity
       root: 2
@@ -21053,7 +20940,7 @@ entities:
             color: '#FFFF00FF'
           decals:
             1446: -23,-32
-  - uid: 9930
+  - uid: 9960
     components:
     - type: ChunkEntity
       root: 2
@@ -21206,7 +21093,7 @@ entities:
             412: -21,23
             413: -22,23
             414: -23,23
-  - uid: 9960
+  - uid: 9970
     components:
     - type: ChunkEntity
       root: 2
@@ -24886,7 +24773,7 @@ entities:
       pos: 3.5,20.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -21115.83
+      secondsUntilStateChange: -22843.46
 - proto: CurtainsWhiteOpen
   entities:
   - uid: 638
@@ -28397,17 +28284,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -25.5,17.5
-  - uid: 3823
-    components:
-    - type: Transform
-      parent: 2
-      pos: -20.5,-18.5
   - uid: 3825
     components:
     - type: Transform
       parent: 2
-      rot: 1.5707963267948966 rad
-      pos: -48.5,11.5
+      pos: -21.5,-18.5
   - uid: 3826
     components:
     - type: Transform
@@ -28420,6 +28301,12 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: -44.5,-16.5
+  - uid: 3847
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: -48.5,9.5
   - uid: 6249
     components:
     - type: Transform
@@ -28571,6 +28458,11 @@ entities:
       - CivilianServices
 - proto: ExtinguisherCabinetFilled
   entities:
+  - uid: 3823
+    components:
+    - type: Transform
+      parent: 2
+      pos: -20.5,-17.5
   - uid: 3824
     components:
     - type: Transform
@@ -28582,13 +28474,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -19.5,-11.5
-  - uid: 3847
-    components:
-    - type: Transform
-      parent: 2
-      pos: -19.5,-17.5
-    - type: Fixtures
-      fixtures: {}
   - uid: 6228
     components:
     - type: Transform
@@ -48532,11 +48417,6 @@ entities:
       pos: -21.5,25.5
     - type: ApcPowerReceiver
       powerLoad: 0
-  - uid: 6418
-    components:
-    - type: Transform
-      parent: 2
-      pos: -23.5,-16.5
   - uid: 6419
     components:
     - type: Transform
@@ -48637,6 +48517,12 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -43.5,-5.5
+  - uid: 9790
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: -21.5,-16.5
 - proto: PoweredSmallLightEmpty
   entities:
   - uid: 7006
@@ -52230,6 +52116,18 @@ entities:
           sink: Off
     - type: Fixtures
       fixtures: {}
+- proto: SignAnomaly
+  entities:
+  - uid: 6418
+    components:
+    - type: Transform
+      parent: 2
+      pos: -23.5,-17.5
+  - uid: 6949
+    components:
+    - type: Transform
+      parent: 2
+      pos: -21.5,-15.5
 - proto: SignBar
   entities:
   - uid: 6946
@@ -52248,13 +52146,11 @@ entities:
       fixtures: {}
 - proto: SignBiohazardMed
   entities:
-  - uid: 6949
+  - uid: 8570
     components:
     - type: Transform
       parent: 2
-      pos: -23.5,-17.5
-    - type: Fixtures
-      fixtures: {}
+      pos: -23.5,-15.5
 - proto: SignBridge
   entities:
   - uid: 6950
@@ -52952,15 +52848,6 @@ entities:
       pos: -12.5,12.5
     - type: Fixtures
       fixtures: {}
-- proto: SignToxins
-  entities:
-  - uid: 7022
-    components:
-    - type: Transform
-      parent: 2
-      pos: -20.5,-17.5
-    - type: Fixtures
-      fixtures: {}
 - proto: SignVirology
   entities:
   - uid: 7023
@@ -53039,35 +52926,27 @@ entities:
     - type: Transform
       parent: 2
       pos: -34.5,10.5
-  - uid: 7031
+  - uid: 7022
     components:
     - type: MetaData
       name: telecomms SMES
     - type: Transform
       parent: 2
       pos: -47.5,9.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 8000000
-- proto: SMESBasicEmpty
-  entities:
-  - uid: 7034
+  - uid: 7031
     components:
     - type: MetaData
       name: south solars SMES
     - type: Transform
       parent: 2
       pos: -14.5,-19.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 8000000
-  - uid: 7035
+  - uid: 7034
     components:
     - type: MetaData
       name: north solars SMES
     - type: Transform
       parent: 2
       pos: -14.5,24.5
-    - type: BatterySelfRecharger
-      autoRechargeRate: 8000000
 - proto: Soap
   entities:
   - uid: 7036
@@ -55051,12 +54930,6 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 28.5,-6.5
-  - uid: 9970
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: -20.5,7.5
 - proto: SurveillanceCameraSupply
   entities:
   - uid: 7276
@@ -58091,6 +57964,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -5.5,-18.5
+  - uid: 7035
+    components:
+    - type: Transform
+      parent: 2
+      pos: -35.5,20.5
   - uid: 7209
     components:
     - type: Transform
@@ -60561,6 +60439,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -30.5,21.5
+  - uid: 8569
+    components:
+    - type: Transform
+      parent: 2
+      pos: -38.5,20.5
   - uid: 8577
     components:
     - type: Transform
@@ -62901,16 +62784,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 25.5,-8.5
-  - uid: 8569
-    components:
-    - type: Transform
-      parent: 2
-      pos: -35.5,20.5
-  - uid: 8570
-    components:
-    - type: Transform
-      parent: 2
-      pos: -38.5,20.5
   - uid: 8571
     components:
     - type: Transform
