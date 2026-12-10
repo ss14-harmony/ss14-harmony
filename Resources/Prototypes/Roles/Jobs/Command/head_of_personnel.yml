@@ -24,6 +24,7 @@
     - !type:DepartmentTimeRequirement
       department: Command
       time: 8h # Harmony: 2.5h -> 8h
+  startingGear: HoPGear
   icon: "JobIconHeadOfPersonnel"
   supervisors: job-supervisors-captain
   guides: [ Command ] # TODO: should have a more specific guidebook page instead of using the department itself
