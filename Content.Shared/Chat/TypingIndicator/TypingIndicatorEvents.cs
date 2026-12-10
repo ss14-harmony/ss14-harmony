@@ -13,12 +13,10 @@ namespace Content.Shared.Chat.TypingIndicator;
 public sealed class TypingChangedEvent : EntityEventArgs
 {
     public readonly TypingIndicatorState State;
-    public readonly ProtoId<TypingIndicatorPrototype>? OverrideIndicator; // DeltaV
 
-    public TypingChangedEvent(TypingIndicatorState state, ProtoId<TypingIndicatorPrototype>? proto = null) // DeltaV: added proto
+    public TypingChangedEvent(TypingIndicatorState state)
     {
         State = state;
-        OverrideIndicator = proto; // DeltaV
     }
 }
 

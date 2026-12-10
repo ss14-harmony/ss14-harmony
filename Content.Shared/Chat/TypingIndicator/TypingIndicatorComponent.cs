@@ -14,12 +14,6 @@ public sealed partial class TypingIndicatorComponent : Component
     /// <summary>
     ///     Prototype id that store all visual info about typing indicator.
     /// </summary>
-    [DataField("proto")]
+    [DataField("proto"), AutoNetworkedField]
     public ProtoId<TypingIndicatorPrototype> TypingIndicatorPrototype = "default";
-
-    /// <summary>
-    /// DeltaV - Allow the indicator to be temporarily overriden
-    /// </summary>
-    [DataField,AutoNetworkedField]
-    public ProtoId<TypingIndicatorPrototype>? TypingIndicatorOverridePrototype;
 }
