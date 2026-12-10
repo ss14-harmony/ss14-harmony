@@ -91,7 +91,7 @@
   parent: MarkerBase
   components:
   - type: GhostRole
-    rules: ghost-role-information-rules-default-team-antagonist
+    rules: ghost-role-information-nukeop-rules
     mindRoles:
     - MindRoleNukeops
     raffle:
@@ -131,7 +131,7 @@
   - type: GhostRole
     name: roles-antag-nuclear-operative-commander-name
     description: roles-antag-nuclear-operative-commander-objective
-    rules: ghost-role-information-rules-default-team-antagonist
+    rules: ghost-role-information-nukeop-rules
     mindRoles:
     - MindRoleNukeopsCommander
 
@@ -143,7 +143,7 @@
   - type: GhostRole
     name: roles-antag-nuclear-operative-agent-name
     description: roles-antag-nuclear-operative-agent-objective
-    rules: ghost-role-information-rules-default-team-antagonist
+    rules: ghost-role-information-nukeop-rules
     mindRoles:
     - MindRoleNukeopsMedic
 
@@ -155,7 +155,7 @@
   - type: GhostRole
     name: roles-antag-nuclear-operative-name
     description: roles-antag-nuclear-operative-objective
-    rules: ghost-role-information-rules-default-team-antagonist
+    rules: ghost-role-information-nukeop-rules
     mindRoles:
     - MindRoleNukeops
 
