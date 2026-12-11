@@ -597,6 +597,7 @@ public sealed partial class BloodstreamSystem : EntitySystem
         // Scale the solution to the volume of the blood.
         var newReagentsSolution = reagents.Clone();
         newReagentsSolution.ScaleTo(ent.Comp.BloodReferenceSolution.MaxVolume);
+        newReagentsSolution.MaxVolume = newReagentsSolution.Volume; // Harmony Change: Fix Synths breaking Lings
 
         // Set the scaled solution as the new blood reference.
         ent.Comp.BloodReferenceSolution = newReagentsSolution;

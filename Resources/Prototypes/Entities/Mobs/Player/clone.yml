@@ -24,6 +24,7 @@
   - Snoring
   - Unrevivable
   - Uncloneable # Harmony
+  - Synth # Harmony
 
 - type: cloningSettings
   parent: [TraitsMental, TraitsPhysical]
