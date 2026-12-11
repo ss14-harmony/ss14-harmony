@@ -1,15 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Added "brown bandana" as a headwear option for Cargo Tech loadout.
-    type: Add
-  - message: Added "red bandana" as a headwear option for Security Officer loadout.
-    type: Add
-  - message: Added "noir trenchcoat" as a outer clothing option for Detective loadout.
-    type: Add
-  id: 73
-  time: '2024-09-23T15:47:12.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/73
 - author: Unisol
   changes:
   - message: Added Aviation number 3, espresso martini and sunset soda to list of
@@ -3791,3 +3780,10 @@
   id: 1466
   time: '2026-12-10T12:13:59.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1560
+- author: TheFlyingSentry
+  changes:
+  - message: RPDs can now deconstruct pipes and no longer deconstruct hulls.
+    type: Fix
+  id: 1467
+  time: '2026-12-11T02:24:44.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1565
