@@ -11,4 +11,6 @@
   - MagazineShotgunEmpty
 #  - MagazineShotgunIncendiary Harmony Change- no incendiary ammo
   - MagazineShotgunSlug
+#   - MagazineShotgunUranium Harmomy Change- no uranuium ammo
+  - MagazineShotgunTranquilizer
   - MagazineLightRifleCaseless # Harmony change - adds .30 rifle caseless to emagged lathes
