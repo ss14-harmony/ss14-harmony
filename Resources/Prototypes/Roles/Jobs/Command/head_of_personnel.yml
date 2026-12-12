@@ -18,7 +18,7 @@
     #   department: Security
     #   time: 2.5h
     - !type:DepartmentTimeRequirement
-      department: Civilian
+      department: Service
       time: 8h
     # Harmony end
     - !type:DepartmentTimeRequirement
