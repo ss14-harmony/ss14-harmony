@@ -16,7 +16,7 @@ public sealed partial class EntityHeaterComponent : Component
     /// Low and medium are 33% and 66% respectively.
     /// </summary>
     [DataField]
-    public float Power = 12000f;
+    public float Power = 1200f; // Harmony - changed from 12000f to 1200f
 
     /// <summary>
     /// Current setting of the heater. If it is off or unpowered it won't heat anything.
