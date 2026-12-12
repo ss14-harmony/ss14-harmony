@@ -1,13 +1,6 @@
 ﻿Entries:
 - author: FluffMe
   changes:
-  - message: In-game Space Law guidebooks are now Harmony Space Law.
-    type: Tweak
-  id: 85
-  time: '2024-09-27T15:45:53.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/85
-- author: FluffMe
-  changes:
   - message: Frezon selling price is changed to 2 spesos per mole.
     type: Tweak
   id: 90
@@ -3786,3 +3779,10 @@
   id: 1470
   time: '2026-12-11T03:14:58.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1572
+- author: TheFlyingSentry
+  changes:
+  - message: Head of Personnel now correct need Service hours rather than Civilian.
+    type: Fix
+  id: 1471
+  time: '2026-12-12T02:41:46.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1573
