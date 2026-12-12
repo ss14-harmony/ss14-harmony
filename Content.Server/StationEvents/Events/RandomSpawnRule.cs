@@ -2,12 +2,16 @@ using Content.Server.StationEvents.Components;
 using Content.Shared.GameTicking.Components;
 // Harmony Change Start - Moffstation Dead Drop Port
 using Content.Server.Radio.EntitySystems;
-using Content.Server.Pinpointer;
+using Content.Shared.Pinpointer;
 using Robust.Shared.Utility;
 // Harmony Change End
 
 namespace Content.Server.StationEvents.Events;
 
+/// <summary>
+/// Handler for events that spawn a given entity at a random tile on the affected station.
+/// </summary>
+/// <seealso cref="RandomSpawnRuleComponent"/>
 public sealed partial class RandomSpawnRule : StationEventSystem<RandomSpawnRuleComponent>
 {
     // Harmony Change Start - Moffstation Dead Drop Port
@@ -24,12 +28,12 @@ public sealed partial class RandomSpawnRule : StationEventSystem<RandomSpawnRule
             Sawmill.Info($"Spawning {ent.Comp1.Prototype} at {coords}");
             // Harmony Change Start - Moffstation Dead Drop Port
             // Spawn(ent.Comp1.Prototype, coords);
-            var ent = Spawn(ent.Comp1.Prototype, coords);
+            var spawn = Spawn(ent.Comp1.Prototype, coords);
 
-            if (comp.RadioMessage is {} radioMessage)
+            if (ent.Comp1.RadioMessage is {} radioMessage)
             {
-                var message = Loc.GetString(radioMessage.Message, ("location", FormattedMessage.RemoveMarkupOrThrow(_navMap.GetNearestBeaconString(ent))));
-                _radio.SendRadioMessage(ent, message, radioMessage.Channel, ent);
+                var message = Loc.GetString(radioMessage.Message, ("location", FormattedMessage.RemoveMarkupOrThrow(_navMap.GetNearestBeaconString(spawn))));
+                _radio.SendRadioMessage(spawn, message, radioMessage.Channel, spawn);
             }
             // Harmony Change End
         }
