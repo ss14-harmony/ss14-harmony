@@ -133,7 +133,6 @@
         - id: DrinkAtomicBombGlass
         - id: DrinkDemonsBlood
         - id: DrinkDoctorsDelightGlass
-        - id: DrinkNeurotoxinGlass
         - id: DrinkNuclearColaGlass
         - id: DrinkSilencerGlass
         - id: DrinkShakeMeat
@@ -141,4 +140,7 @@
         - id: DrinkHoochGlass
         - id: DrinkBeepskySmashGlass
         - id: DrinkBacchusBlessing
+        # imp
+        - id: DrinkBatteryAcidGlass
+        - id: DrinkAngelsKissGlass
     offset: 0.0

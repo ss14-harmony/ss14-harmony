@@ -54,7 +54,6 @@
         name: id-card-console-privileged-id
         ejectSound: /Audio/Machines/id_swipe.ogg
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-        ejectOnBreak: true
         swap: false
         whitelist:
           components:
@@ -78,7 +77,8 @@
         AccessOverrider-privilegedId: !type:ContainerSlot
     # Begin Harmony change to make the access configurator a steal target
     - type: StealTarget
-      stealGroup: AccessConfigurator
+      stealGroup:
+      - AccessConfigurator
     # End Harmony change
 
 - type: entity
@@ -140,7 +140,6 @@
       startingItem: UniversalIDCard
       ejectSound: /Audio/Machines/id_swipe.ogg
       insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-      ejectOnBreak: true
       swap: false
       whitelist:
         components:
@@ -168,7 +167,6 @@
       startingItem: XenoborgIDCard
       ejectSound: /Audio/Machines/id_swipe.ogg
       insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-      ejectOnBreak: true
       disableEject: true
       swap: false
       whitelist:

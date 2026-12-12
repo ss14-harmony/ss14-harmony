@@ -102,9 +102,14 @@ public sealed partial class WantedListUiFragment : BoxContainer
             "wanted-list-job-label",
             ("job", record.TargetInfo.JobTitle.ToLower())
         ));
+
+        var species = record.TargetInfo.Synthetic // Misfit - Add synthetic prefix to wanted list cart
+            ? Loc.GetString("synthetic-component-prefix", ("species", record.TargetInfo.Species)).ToLower()
+            : record.TargetInfo.Species.ToLower();
+
         TargetSpecies.SetMessage(GetLoc(
             "wanted-list-species-label",
-            ("species", record.TargetInfo.Species.ToLower())
+            ("species", species) // Misfit - Add synthetic prefix to wanted list cart
         ));
         TargetGender.SetMessage(GetLoc(
             "wanted-list-gender-label",
@@ -215,7 +220,7 @@ public sealed partial class WantedListUiFragment : BoxContainer
                 _ => record.Status.ToString(),
             };
 
-            if (_prototypeManager.TryIndex<SecurityIconPrototype>(proto, out var prototype))
+            if (_prototypeManager.TryIndex<StatusIconPrototype>(proto, out var prototype))
             {
                 rect.Texture = _spriteSystem.Frame0(prototype.Icon);
             }

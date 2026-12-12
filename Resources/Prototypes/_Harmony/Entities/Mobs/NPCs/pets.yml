@@ -15,7 +15,6 @@
     rules: ghost-role-information-nonantagonist-rules
   - type: GhostTakeoverAvailable
   - type: Butcherable
-    butcheringType: Spike
     spawned:
     - id: FoodMeat
       amount: 3
@@ -78,4 +77,5 @@
     - CannotSuicide
     - VimPilot
   - type: StealTarget
-    stealGroup: AnimalGlorp
+    stealGroup:
+    - AnimalGlorp

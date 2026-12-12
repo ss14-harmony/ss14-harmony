@@ -45,8 +45,7 @@
   - type: TypingIndicator
     proto: robot
   - type: Vocal
-    sounds:
-      Unsexed: UnisexSilicon
+    emoteSounds: UnisexSilicon
   - type: Emoting
   - type: ZombieImmune
   - type: ProtectedFromStepTriggers
@@ -150,6 +149,11 @@
   - type: Vocalizer
   - type: DatasetVocalizer
     dataset: FirebotAd
+# Harmony Change - Allows FireBots to be sentience through the sentience event
+  - type: SentienceTarget
+    flavorKind: station-event-random-sentience-flavor-mechanical
+    weight: 0.025
+# Harmony Change End
 
 - type: entity
   parent: MobSiliconBase
@@ -245,8 +249,7 @@
       params:
         variation: 0.125
   - type: Vocal
-    sounds:
-      Unsexed: Cluwne
+    emoteSounds: Cluwne
   - type: ExplodeOnTrigger
   - type: Explosive
     explosionType: Default
@@ -291,6 +294,11 @@
     interactFailureString: petting-failure-cleanbot
     interactSuccessSound:
       path: /Audio/Ambience/Objects/periodic_beep.ogg
+# Harmony Change - Allows CleanBots to be sentience through the sentience event
+  - type: SentienceTarget
+    flavorKind: station-event-random-sentience-flavor-mechanical
+    weight: 0.025
+# Harmony Change End
 
 - type: entity
   parent:
@@ -340,6 +348,11 @@
   - type: Inventory
     templateId: medibot
   - type: DoAfter
+  # Harmony Change - Allows Medibots to be sentience through the sentience event
+  - type: SentienceTarget
+    flavorKind: station-event-random-sentience-flavor-mechanical
+    weight: 0.025
+# Harmony Change End
 
 - type: entity
   parent:
@@ -424,7 +437,7 @@
     enabled: false
     radius: 3.5
     softness: 2
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle
     autoRot: true
   - type: FootstepModifier
     footstepSoundCollection:
@@ -442,6 +455,9 @@
     - Supply
   - type: Puller
     needsHands: false
+  - type: Strap
+    position: Down
+    rotation: -90
 
 - type: entity
   parent: [ MobSiliconBase, MobCombat ]

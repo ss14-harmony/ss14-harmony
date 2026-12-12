@@ -54,6 +54,7 @@ markings-layer-SnoutCover = Snout (Cover)
 markings-layer-HeadSide = Head (Side)
 markings-layer-HeadTop = Head (Top)
 markings-layer-Eyes = Eyes
+markings-layer-OverEyes = Over Eyes
 markings-layer-RArm = Right Arm
 markings-layer-LArm = Left Arm
 markings-layer-RHand = Right Hand
@@ -63,4 +64,6 @@ markings-layer-LLeg = Left Leg
 markings-layer-RFoot = Right Foot
 markings-layer-LFoot = Left Foot
 markings-layer-Overlay = Overlay
-markings-layer-TailOverlay = Tail Accessories # Harmony Change (overlay -> tail accessories)
+# start Harmony Change (overlay -> tail accessories)
+markings-layer-TailOverlay = Tail Accessories
+# end Harmony change
