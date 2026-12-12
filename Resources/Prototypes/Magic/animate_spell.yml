@@ -8,9 +8,10 @@
     useDelay: 0
     sound: !type:SoundPathSpecifier
       path: /Audio/Magic/staff_animation.ogg
-    icon:
-      sprite: Objects/Magic/magicactions.rsi
-      state: spell_default
+  - type: Sprite
+    sprite: Objects/Magic/magicactions.rsi
+    layers:
+    - state: spell_default
   - type: EntityTargetAction
     whitelist:
       components:
@@ -44,7 +45,7 @@
         angle: 0.0
         damage:
           types:
-            Blunt: 10
+            Blunt: 5 # Harmony Changes - Nerf Staff of Animation damage 10 -> 5
       - type: NpcFactionMember
         factions:
         - Wizard
