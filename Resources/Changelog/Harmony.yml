@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Frezon selling price is changed to 2 spesos per mole.
-    type: Tweak
-  id: 90
-  time: '2024-10-03T07:23:02.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/90
 - author: spanky-spanky
   changes:
   - message: Added two syndicate shuttles for admin events.
@@ -3786,3 +3779,10 @@
   id: 1471
   time: '2026-12-12T02:41:46.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1573
+- author: dragydevi
+  changes:
+  - message: Upstream Stable as of 12/9/2026
+    type: Tweak
+  id: 1472
+  time: '2026-12-14T07:19:26.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1569
