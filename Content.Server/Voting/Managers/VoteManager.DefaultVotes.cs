@@ -28,6 +28,7 @@ namespace Content.Server.Voting.Managers
         [Dependency] private IBanManager _bans = default!;
         [Dependency] private VoteWebhooks _voteWebhooks = default!;
 
+        private RoundEndSystem? _roundEndSystem;
         private VotingSystem? _votingSystem;
         private RoleSystem? _roleSystem;
         private ServerGameTicker? _gameTicker;
@@ -601,6 +602,9 @@ namespace Content.Server.Voting.Managers
         // Start of Harmony additions: Change Auto evac call to OOC
         private void CreateAutoEvacVote(ICommonSession? initiator)
         {
+            if(_roundEndSystem == null)
+                _roundEndSystem = _entityManager.SystemOrNull<RoundEndSystem>();
+
             var alone = _playerManager.PlayerCount == 1 && initiator != null;
             var options = new VoteOptions
             {
@@ -629,18 +633,28 @@ namespace Content.Server.Voting.Managers
                 var votesNo = vote.VotesPerOption["no"];
                 var total = votesYes + votesNo;
 
-                var ratioRequired = _cfg.GetCVar(CCVars.VoteRestartRequiredRatio);
                 if (total > 0 && votesYes >= votesNo)
                 {
-                        _adminLogger.Add(LogType.Vote, LogImpact.Low, $"Restart vote succeeded: {votesYes}/{votesNo}");
+                    if (_roundEndSystem != null && _roundEndSystem.ShuttleTimeLeft > TimeSpan.Zero) // Evac was already called
+                    {
+                        _adminLogger.Add(LogType.Vote,
+                            LogImpact.Low,
+                            $"Evac vote succeeded but it was already enroute: {votesYes}/{votesNo}");
+                        _chatManager.DispatchServerAnnouncement(Loc.GetString("ui-vote-autoevac-enroute"));
+                    }
+                    else
+                    {
+                        _adminLogger.Add(LogType.Vote, LogImpact.Low, $"Evac vote succeeded: {votesYes}/{votesNo}");
                         _chatManager.DispatchServerAnnouncement(Loc.GetString("ui-vote-autoevac-succeeded"));
 
                         var roundEnd = _entityManager.EntitySysManager.GetEntitySystem<RoundEndSystem>();
-                        roundEnd.RequestRoundEnd(checkCooldown: false, text: "round-end-system-shuttle-auto-called-announcement");
+                        roundEnd.RequestRoundEnd(checkCooldown: false,
+                            text: "round-end-system-shuttle-auto-called-announcement");
+                    }
                 }
                 else
                 {
-                    _adminLogger.Add(LogType.Vote, LogImpact.Low, $"Restart vote failed: {votesYes}/{votesNo}");
+                    _adminLogger.Add(LogType.Vote, LogImpact.Low, $"Evac vote failed: {votesYes}/{votesNo}");
                     _chatManager.DispatchServerAnnouncement(
                         Loc.GetString("ui-vote-autoevac-failed"));
                 }

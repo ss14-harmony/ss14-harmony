@@ -386,7 +386,7 @@ namespace Content.Server.RoundEnd
             {
                 if (!_shuttle.EmergencyShuttleArrived && ExpectedCountdownEnd is null)
                 {
-                    // Start of Harmony additions: Change Auto evac call to OOC
+                    // Start of Harmony additions: Change Auto evac call to be OOC
                     // RequestRoundEnd(checkCooldown: false, text: "round-end-system-shuttle-auto-called-announcement");
                     _voting.CreateStandardVote(null, StandardVoteType.AutoEvacCall);
                     // End of Harmony additions

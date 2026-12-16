@@ -181,10 +181,10 @@ public sealed partial class CCVars
     // Start of Harmony additions: Change Auto evac call to OOC
 
     /// <summary>
-    ///     Allows enabling/disabling player-started votekick for ultimate authority
+    ///     Allows enabling/disabling non admin-started auto evac calls.
     /// </summary>
-    public static readonly CVarDef<bool> AutoEvacCallEnabled =
-        CVarDef.Create("voteautoevaccall.enabled", false, CVar.SERVERONLY);
+    public static readonly CVarDef<bool>
+        AutoEvacCallEnabled = CVarDef.Create("voteautoevaccall.enabled", false, CVar.SERVERONLY);
 
     /// <summary>
     ///     Sets the duration of the auto evac vote timer when alone.
