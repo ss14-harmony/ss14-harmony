@@ -36,17 +36,17 @@
   - type: SubGamemodes
     rules:
     - id: Thief
-      prob: 0.5
+      prob: 0.45 # Harmony Change, 0.5 > 0.45
     - id: SubWizard
       prob: 0.05
     - id: SubXenoborgs
       prob: 0.05
     # Harmony start
     - id: BloodBrothers
-      prob: 0.5
+      prob: 0.45 # Harmony Change, 0.5 > 0.45
     # Harmony end
     - id: Changeling
-      prob: 0.25
+      prob: 0.4 # Harmony Change, 0.25 -> 0.4
 
 - type: entity
   parent: BaseGameRule
@@ -184,6 +184,7 @@
       proto: NukeopsMedic
     - !type:LinearAntagCount
       proto: NukeopsOperative
+      playerRatio: 6 # Harmony Change: 2nd Operative at 32 readies instead of 40 (10 + 10 + 6 + 6)
       range:
         min: 1
         max: 2 # Harmony Change: 3 -> 2
