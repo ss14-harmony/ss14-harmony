@@ -28,10 +28,10 @@ namespace Content.Server.Voting.Managers
         [Dependency] private IBanManager _bans = default!;
         [Dependency] private VoteWebhooks _voteWebhooks = default!;
 
-        private RoundEndSystem? _roundEndSystem;
         private VotingSystem? _votingSystem;
         private RoleSystem? _roleSystem;
         private ServerGameTicker? _gameTicker;
+        private RoundEndSystem? _roundEndSystem; // Harmony Addition: OOC Evac Vote
 
         private static readonly Dictionary<StandardVoteType, CVarDef<bool>> VoteTypesToEnableCVars = new()
         {
