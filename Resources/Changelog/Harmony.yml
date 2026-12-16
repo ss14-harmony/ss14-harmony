@@ -1,90 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Added "The Floodlight" poster by sevount.
-    type: Add
-  id: 64
-  time: '2024-09-21T05:16:17.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/64
-- author: jack-thedragon95
-  changes:
-  - message: Added "Purplicious" HUD theme. PURPLE!
-    type: Add
-  id: 65
-  time: '2024-09-22T02:10:50.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/65
-- author: spanky-spanky
-  changes:
-  - message: Removed Spanky's beta of refined Omega due to changes being merged upstream.
-    type: Remove
-  - message: Original Omega is returned to map pool.
-    type: Tweak
-  id: 68
-  time: '2024-09-20T18:40:53.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/68
-- author: FluffMe
-  changes:
-  - message: Changed "Work Hard" and "Makeshift Clown Poster" sprites and descriptions
-      (by LevitatingTree).
-    type: Tweak
-  id: 69
-  time: '2024-09-20T18:39:19.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/69
-- author: FluffMe
-  changes:
-  - message: Added "Fallen Can", "Faded Poster", "Magic Candle", and "Super-Matter"
-      posters by LevitatingTree.
-    type: Add
-  id: 71
-  time: '2024-09-23T15:40:11.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/71
-- author: FluffMe
-  changes:
-  - message: Added "brown bandana" as a headwear option for Cargo Tech loadout.
-    type: Add
-  - message: Added "red bandana" as a headwear option for Security Officer loadout.
-    type: Add
-  - message: Added "noir trenchcoat" as a outer clothing option for Detective loadout.
-    type: Add
-  id: 73
-  time: '2024-09-23T15:47:12.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/73
-- author: Unisol
-  changes:
-  - message: Added Aviation number 3, espresso martini and sunset soda to list of
-      cocktails
-    type: Add
-  id: 76
-  time: '2024-09-26T03:48:23.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/76
-- author: FluffMe
-  changes:
-  - message: Added "Harmony Changelog" tab to the in-game Changelogs.
-    type: Add
-  id: 77
-  time: '2024-09-26T06:09:18.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/77
-- author: FluffMe
-  changes:
-  - message: Added 4 more posters by LevitatingTree.
-    type: Add
-  id: 82
-  time: '2024-09-27T11:13:49.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/82
-- author: FluffMe
-  changes:
-  - message: In-game Space Law guidebooks are now Harmony Space Law.
-    type: Tweak
-  id: 85
-  time: '2024-09-27T15:45:53.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/85
-- author: FluffMe
-  changes:
-  - message: Frezon selling price is changed to 2 spesos per mole.
-    type: Tweak
-  id: 90
-  time: '2024-10-03T07:23:02.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/90
 - author: spanky-spanky
   changes:
   - message: Added two syndicate shuttles for admin events.
@@ -3792,3 +3706,83 @@
   id: 1461
   time: '2026-12-08T10:18:57.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1558
+- author: TheFlyingSentry
+  changes:
+  - message: Staff of Animation's lemmings now do 5 blunt damage.
+    type: Tweak
+  id: 1462
+  time: '2026-12-08T14:53:20.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1510
+- author: daseiinn
+  changes:
+  - message: Added a very small chance that the Mallet of Malice will deal 200 blunt
+      randomly
+    type: Tweak
+  - message: Mallet of Malice will no longer be easily disarm-able like toys can be.
+    type: Tweak
+  id: 1463
+  time: '2026-12-08T15:07:58.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1503
+- author: daseiinn
+  changes:
+  - message: Nuke now has a ticking sound when armed!
+    type: Add
+  id: 1464
+  time: '2026-12-08T15:10:32.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1394
+- author: whythelettuce
+  changes:
+  - message: Amber, Jellyfish, and Mira have been partially updated for the respritening.
+    type: Tweak
+  id: 1465
+  time: '2026-12-09T10:42:39.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1557
+- author: whythelettuce
+  changes:
+  - message: Atlas Station updated for Genpop and Respritening.
+    type: Tweak
+  id: 1466
+  time: '2026-12-10T12:13:59.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1560
+- author: TheFlyingSentry
+  changes:
+  - message: RPDs can now deconstruct pipes and no longer deconstruct hulls.
+    type: Fix
+  id: 1467
+  time: '2026-12-11T02:24:44.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1565
+- author: TheFlyingSentry
+  changes:
+  - message: NT has relented to giving back HoPs gear back after budget cuts!
+    type: Fix
+  id: 1468
+  time: '2026-12-11T02:50:18.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1566
+- author: TheFlyingSentry
+  changes:
+  - message: Culled the Mini Dragon population due to stations being overwhelmed.
+    type: Fix
+  id: 1469
+  time: '2026-12-11T02:59:30.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1567
+- author: TheFlyingSentry
+  changes:
+  - message: Synths no longer cause Changelings bloodstream to explode.
+    type: Fix
+  id: 1470
+  time: '2026-12-11T03:14:58.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1572
+- author: TheFlyingSentry
+  changes:
+  - message: Head of Personnel now correct need Service hours rather than Civilian.
+    type: Fix
+  id: 1471
+  time: '2026-12-12T02:41:46.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1573
+- author: dragydevi
+  changes:
+  - message: Upstream Stable as of 12/9/2026
+    type: Tweak
+  id: 1472
+  time: '2026-12-14T07:19:26.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1569

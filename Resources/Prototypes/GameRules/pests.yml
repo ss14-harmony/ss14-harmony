@@ -74,8 +74,9 @@
     duration: 20
     minimumPlayers: 1
   - type: VentCrittersRule
-    entries:
+    specialEntries: # Harmony change: Entries -> specialEntries
     - id: SpawnPointGhostMiniDragon
+      prob: 0.001 # Harmony Change: guaranteed to .1%
 # Funky End
 
 - type: entity
