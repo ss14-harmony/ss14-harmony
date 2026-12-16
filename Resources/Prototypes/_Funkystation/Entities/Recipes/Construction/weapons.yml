@@ -3,12 +3,12 @@
 # SPDX-License-Identifier: MIT
 
 - type: construction
-  name: improvised energy sword
+  name: construction-improvised-energy-sword-name # Harmony
   id: Tsword
   graph: Tsword
   startNode: start
   targetNode: tsword
   category: construction-category-weapons
-  description: A energy sword cobbled together from random parts. Burns through power like no other.
+  description: construction-improvised-energy-sword-desc # Harmony
   icon: { sprite: _Funkystation/Objects/Weapons/Melee/improvised_esword.rsi, state: icon }
   objectType: Item
