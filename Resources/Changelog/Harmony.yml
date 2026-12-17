@@ -1,12 +1,4 @@
 ﻿Entries:
-- author: Unisol
-  changes:
-  - message: Syndicate ID is now available in the uplink. Opens Syndicate doors. Does
-      not open Nanotrasen doors.
-    type: Add
-  id: 95
-  time: '2024-10-05T15:57:48.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/95
 - author: FluffMe
   changes:
   - message: Added no EORG reminder popup at the end of the round.
@@ -3787,3 +3779,11 @@
   id: 1473
   time: '2026-12-17T06:29:27.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/969
+- author: dragydevi
+  changes:
+  - message: Working mindshields have been shipped to Nanotrasen facilities in the
+      Harmony Sector
+    type: Fix
+  id: 1474
+  time: '2026-12-17T07:42:44.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1578
