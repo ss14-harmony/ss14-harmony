@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: spanky-spanky
-  changes:
-  - message: Added two syndicate shuttles for admin events.
-    type: Add
-  id: 93
-  time: '2024-09-30T02:00:09.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/93
 - author: Unisol
   changes:
   - message: Syndicate ID is now available in the uplink. Opens Syndicate doors. Does
@@ -3786,3 +3779,11 @@
   id: 1472
   time: '2026-12-14T07:19:26.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1569
+- author: kleinerstation13
+  changes:
+  - message: Added the Gattar, a musician only uplink weapon. Play tunes and shoot
+      at things, all at the same time!
+    type: Add
+  id: 1473
+  time: '2026-12-17T06:29:27.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/969
