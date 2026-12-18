@@ -5,7 +5,7 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
-using Content.Shared._RMC14.Voicelines;
+using Content.Shared._Dusk.Audio; // Dusk Change: Speech sound muting
 using Robust.Shared.Player; // Harmony - Use RMC14 to mute speechsounds
 
 namespace Content.Shared.Speech.EntitySystems;
