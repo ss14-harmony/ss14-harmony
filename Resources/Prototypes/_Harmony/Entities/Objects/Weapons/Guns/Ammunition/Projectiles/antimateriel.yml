@@ -1,28 +1,4 @@
 - type: entity
-  parent: BaseBulletIncendiary
-  id: BulletAntiMaterialIncendiary
-  categories: [ HideSpawnMenu ]
-  name: bullet (.60 incendiary)
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Blunt: 25
-        Structural: 100
-  - type: Sprite
-    noRot: false
-    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
-    layers:
-    - state: bullet
-      shader: unshaded
-  - type: IgniteOnCollide
-    fireStacks: 3
-  - type: PointLight
-    radius: 3.5
-    energy: 7.0
-
-
-- type: entity
   parent: BaseBullet
   id: BulletAntiMaterialHollowPoint
   categories: [ HideSpawnMenu ]
