@@ -10,7 +10,7 @@ uplink-rifle-foamgun-name = Waffle Co. Astro Ace
 uplink-rifle-foamgun-desc = A stealthy rifle of unexpectedly good quality. Its fabricated exterior feels rugged, and its mechanisms are sturdy. Some call it a toy, others call it a tool. Everyone, however...calls it a weapon. Fires .30 rifle caliber rounds.
 
 uplink-rifle-taipan-name = Taipan Bundle
-uplink-rifle-taipan-desc = Contains the Taipan, a silenced carbine that features a deadly burst mode, bundled with 4 magazines. Uses .25 caseless ammo.
+uplink-rifle-taipan-desc = Contains the Taipan, a silenced carbine that features a deadly burst mode, bundled with 2 magazines. Uses .25 caseless ammo.
 
 # Explosive
 
