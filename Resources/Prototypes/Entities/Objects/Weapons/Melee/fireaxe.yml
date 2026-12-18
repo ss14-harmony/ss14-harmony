@@ -64,12 +64,19 @@
 - type: entity
   id: FireAxeFlaming
   name: fire axe
-  parent: [ BaseSyndicateContraband, FireAxe ]
-  description: Why fight fire with an axe when you can fight with fire and axe? Now featuring rugged rubberized handle!
+  parent: [BaseSyndicateContraband, FireAxe]
+  # Start Harmony change - changed description
+  # description: Why fight fire with an axe when you can fight with fire and axe? Now featuring rugged rubberized handle!
+  description: An improved version of a standard Nanotrasen Fireaxe™. While originally kitbashed by the Gorlex Marauders from various Syndicate equipment, it was further retrofitted with modern technology by Waffle Corp. engineers and is now issued as a breaching tool to Syndicate strike teams. The scalding blade allows it not only to melt through walls, but also most armor when thrown at a high enough speed!
+  # End Harmony change
   components:
   - type: MeleeWeapon
     wideAnimationRotation: 135
     swingLeft: true
+    # Harmony change
+    soundHit:
+      path: /Audio/_Harmony/Weapons/axe_hit.ogg
+    # End Harmony change
   - type: Item
     shape:
     - 1,0,2,5
@@ -81,18 +88,30 @@
   - type: IgniteOnMeleeHit
     fireStacks: 1
   - type: Sprite
-    sprite: Objects/Weapons/Melee/fireaxeflaming.rsi
+    # Harmony change - Changed sprite path
+    # sprite: Objects/Weapons/Melee/fireaxeflaming.rsi
+    sprite: _Harmony/Objects/Weapons/Melee/fireaxeflaming.rsi
+    # End Harmony change
     state: icon
   - type: Clothing
-    sprite: Objects/Weapons/Melee/fireaxeflaming.rsi
+    # Harmony change - Changed sprite path
+    # sprite: Objects/Weapons/Melee/fireaxeflaming.rsi
+    sprite: _Harmony/Objects/Weapons/Melee/fireaxeflaming.rsi
+    # End Harmony change
     quickEquip: false
     slots:
     - back
     - suitStorage
-  # Harmony specific addition, to prevent the Syndicate fire axe from ripping up plating
+  # Start of Harmony specific additions
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Slash: 10
+        Heat: 10
+        Structural: 40
   - type: Tool
     qualities:
     - Prying
     - Slicing
     - Sawing
-  # End of Harmony specific addition
+  # End of Harmony specific additions
