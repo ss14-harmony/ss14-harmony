@@ -44,6 +44,39 @@
   - SalvagePDA
   - SeniorSalvagePDA
 
+# Security Guns
+- type: loadoutGroup
+  id: SecurityRevolverFirearm
+  name: loadout-group-revolver-gun
+  maxLimit: 1
+  loadouts:
+  - SecurityRevolverInspector
+  - SecurityRevolverJudge
+
+- type: loadoutGroup
+  id: SecurityFirearm
+  name: loadout-group-security-gun
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmWeaponPistolMk58
+  - SecurityFirearmWeaponPistolPA57
+  - SecurityFirearmWeaponPistolNSP
+
+# Security Ammo
+- type: loadoutGroup
+  id: SecurityRevolverAmmo # only one choice but its here incase somebody wants to add more
+  name: loadout-group-revolver-ammo
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmSpeedLoaderMagnum
+
+- type: loadoutGroup
+  id: SecurityFirearmAmmo # only one choice but its here incase somebody wants to add more
+  name: loadout-group-security-gun-ammo
+  maxLimit: 1
+  loadouts:
+  - SecurityFirearmMagazinePistol
+
 # Wildcards
 
 - type: loadoutGroup

@@ -30,8 +30,8 @@
   storage:
     back:
     - Flash
-    - MagazinePistol
-    - WeaponPistolMk58
+#    - MagazinePistol # harmony - moved to loadouts
+#   - WeaponPistolMk58 # harmony - moved to loadouts
 
 - type: chameleonOutfit
   id: SecurityOfficerChameleonOutfit
