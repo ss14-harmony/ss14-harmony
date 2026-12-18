@@ -17,10 +17,16 @@
           "name": "mag-1"
         },
         {
+          "name": "red"
+        },
+        {
           "name": "blue"
         },
         {
           "name": "uplink"
+        },
+        {
+            "name": "red-icon"
         },
         {
             "name": "blue-icon"

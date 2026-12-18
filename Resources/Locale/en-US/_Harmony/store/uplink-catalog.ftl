@@ -49,13 +49,16 @@ uplink-rifle-magazine-bandit-name = DMR Magazine (.30 rifle caseless)
 uplink-rifle-magazine-bandit-desc = Rifle magazine with 15 cartridges. Compatible with the Bandit.
 
 uplink-sniper-ammo-harmony-name = Sniper Magazine (.60 antimateriel)
-uplink-sniper-ammo-harmony-desc = Sniper magazine with 5 anti-materiel cartridges. Compatible with the Hristov.
+uplink-sniper-ammo-harmony-desc = Sniper magazine with 5 antimateriel cartridges. Compatible with the Hristov.
+
+uplink-sniper-ammo-incend-name = Sniper Magazine (.60 incendiary)
+uplink-sniper-ammo-incend-desc = Sniper magazine with 5 incendiary cartridges. Compatible with the Hristov.
 
 uplink-sniper-ammo-hp-name = Sniper Magazine (.60 hollow point)
 uplink-sniper-ammo-hp-desc = Sniper magazine with 5 hollow point cartridges. Compatible with the Hristov.
 
 uplink-sniper-ammo-bundle-name = Hristov Ammo Bundle
-uplink-sniper-ammo-bundle-desc = Contains two anti-materiel and two Hollow Point magazines which trade their penetration for tremendously high single-target damage, compatible with the Hristov.
+uplink-sniper-ammo-bundle-desc = Contains two incendiary magazines which set targets on fire, and two Hollow Point magazines which trade penetration for tremendously high single-target damage, compatible with the Hristov.
 
 # Chemicals
 

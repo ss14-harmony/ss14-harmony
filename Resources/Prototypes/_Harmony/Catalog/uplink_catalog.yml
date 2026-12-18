@@ -201,7 +201,7 @@
   productEntity: ClothingBackpackDuffelSyndicateAmmoHristovFilled
   icon: { sprite: /Textures/_Harmony/Objects/Weapons/Guns/Ammunition/Magazines/Sniper/hristovmag.rsi, state: uplink }
   cost:
-    Telecrystal: 8
+    Telecrystal: 10
   categories:
   - UplinkAmmo
   conditions:
@@ -211,6 +211,26 @@
       - NukeOpsUplink
   - !type:ListingLimitedStockCondition
     stock: 1
+
+- type: listing
+  id: UplinkSniperAmmoIncend
+  name: uplink-sniper-ammo-incend-name
+  description: uplink-sniper-ammo-incend-desc
+  productEntity: MagazineAntiMaterielIncendiary
+  icon: { sprite: /Textures/_Harmony/Objects/Weapons/Guns/Ammunition/Magazines/Sniper/hristovmag.rsi, state: red-icon }
+  cost:
+    Telecrystal: 3
+  categories:
+  - UplinkAmmo
+  conditions:
+  - !type:BuyerWhitelistCondition
+    blacklist:
+      components:
+      - SurplusBundle
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 - type: listing
   id: UplinkSniperAmmoHP
