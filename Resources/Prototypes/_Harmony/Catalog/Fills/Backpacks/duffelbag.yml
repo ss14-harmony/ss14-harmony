@@ -52,11 +52,11 @@
   id: ClothingBackpackDuffelSyndicateAmmoHristovFilled
   name: Hristov ammo bundle
   suffix: Harmony
-  description: Now you're cooking with gas! Contains 2 incendiary magazines and 2 hollow point magazines compatible with the Hristov.
+  description: Now you're cooking with gas! Contains 2 anti-materiel magazines and 2 hollow point magazines compatible with the Hristov.
   components:
   - type: StorageFill
     contents:
     - id: MagazineAntiMaterielHollowPoint
       amount: 2
-    - id: MagazineAntiMaterielIncendiary
+    - id: MagazineAntiMateriel
       amount: 2
