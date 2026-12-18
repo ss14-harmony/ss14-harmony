@@ -15,8 +15,7 @@ public sealed partial class SpeechSoundSystem : EntitySystem
     [Dependency] private IGameTiming _gameTiming = default!;
     [Dependency] private INetManager _net = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
-    // Harmony - Use RMC14 system to give the option to mute speechsounds
-    [Dependency] private HumanoidVoicelinesSystem _humanoidVoicelines = default!;
+    [Dependency] private SpeciesMutingSystem _speciesMuting = default!; // Dusk Change: Speech sound muting
 
     [SubscribeLocalEvent]
     private void OnEntitySpoke(Entity<SpeechComponent> ent, ref EntitySpokeEvent args)
@@ -34,15 +33,15 @@ public sealed partial class SpeechSoundSystem : EntitySystem
         var sound = GetSpeechSound(ent, args.Message);
         ent.Comp.LastTimeSoundPlayed = currentTime;
         if (_net.IsServer) // TODO: replace this call with PlayPredicted when chat is predicted.
-        // Harmony Change Start - option to toggle off speech sounds
+        // Start Dusk Change: Speech sound muting
+        //_audio.PlayPvs(sound, uid);
         {
-            //_audio.PlayPvs(sound, ent);
-            var filter = Filter.Pvs(ent).RemoveWhere(s => !_humanoidVoicelines.ShouldPlayVoicelines(ent.Owner, s));
+            var filter = Filter.Pvs(uid).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(uid, s));
             if (filter.Count == 0)
                 return;
-            _audio.PlayEntity(sound, filter, ent, true);
+            _audio.PlayEntity(sound, filter, uid, true);
         }
-        // Harmony Change End
+        // End Dusk Change
     }
 
     /// <summary>
