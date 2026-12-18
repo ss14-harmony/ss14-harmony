@@ -45,7 +45,7 @@
 - type: loadout
   id: SecurityRevolverInspector
   storage:
-    belt:
+    back:
     - WeaponRevolverInspector
 
 - type: loadout
@@ -54,7 +54,7 @@
   - !type:GroupLoadoutEffect
     proto: MasterDetective
   storage:
-    belt:
+    back:
     - WeaponRevolverJudge
 
 # Ammo

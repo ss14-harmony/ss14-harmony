@@ -31,21 +31,24 @@
 # Firearms
 - type: loadout
   id: SecurityFirearmWeaponPistolPA57
-  equipment:
-    pocket1: WeaponPistolPA57
+  storage:
+    back:
+    - WeaponPistolPA57
 
 - type: loadout
   id: SecurityFirearmWeaponPistolNSP
   effects:
   - !type:GroupLoadoutEffect
     proto: SeniorOfficer
-  equipment:
-    pocket1: WeaponPistolNSP
+  storage:
+    back:
+    - WeaponPistolNSP
 
 - type: loadout
   id: SecurityFirearmWeaponPistolMk58
-  equipment:
-    pocket1: WeaponPistolMk58
+  storage:
+    back:
+    - WeaponPistolMk58
 
 # Ammo
 - type: loadout
