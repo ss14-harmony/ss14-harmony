@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Added no EORG reminder popup at the end of the round.
-    type: Add
-  id: 96
-  time: '2024-09-30T15:31:30.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/96
 - author: DieselMohawk
   changes:
   - message: Added HoP Turtleneck. Available in HoP Loadout and in Uniform Printer.
@@ -3787,3 +3780,10 @@
   id: 1474
   time: '2026-12-17T07:42:44.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1578
+- author: dragydevi
+  changes:
+  - message: Syndicate Dead Drop Minor Event
+    type: Add
+  id: 1475
+  time: '2026-12-18T02:20:55.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1386
