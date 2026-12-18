@@ -155,14 +155,13 @@ public sealed partial class SpeciesMutingSystem : EntitySystem
         return _config.GetClientCVar<bool>(forPlayer.Channel, play.Name);
     }
 
-    public bool ShouldPlayVoicelines(Entity<SpeechComponent?> vocalizer, ICommonSession forPlayer)
+    public bool ShouldPlayVoicelines(Entity<SpeechComponent> vocalizer, ICommonSession forPlayer)
     {
         if (forPlayer.AttachedEntity == vocalizer &&
             !_config.GetClientCVar(forPlayer.Channel, RMCCVars.RMCPlayVoicelinesYourself))
             return false;
 
-        if (!_speechQuery.Resolve(vocalizer, ref vocalizer.Comp, false) ||
-            !_voicelineCVars.TryGetValue(vocalizer.Comp.SpeechSounds ?? HumanVoice, out var play))
+        if (!_voicelineCVars.TryGetValue(vocalizer.Comp.SpeechSounds ?? HumanVoice, out var play))
             return true;
 
         return _config.GetClientCVar<bool>(forPlayer.Channel, play.Name);
