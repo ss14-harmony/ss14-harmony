@@ -1,10 +1,10 @@
 using System.Collections.Frozen;
-using Content.Shared._RMC14.Voicelines; // Harmony, RMC14
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Speech;
 using Robust.Shared.Player; // Harmony, RMC14
 using Robust.Shared.Audio;
 using Robust.Shared.Random;
+using Content.Shared._Dusk.Audio; // Dusk Change: Emote sound muting
 
 namespace Content.Shared.Chat;
 
@@ -12,8 +12,7 @@ public abstract partial class SharedChatSystem
 {
     private FrozenDictionary<string, EmotePrototype> _wordEmoteDict = FrozenDictionary<string, EmotePrototype>.Empty;
 
-    // Harmony, RMC14 - Mute Emotes Option
-    [Dependency] private HumanoidVoicelinesSystem _humanoidVoicelines = default!;
+    [Dependency] private SpeciesMutingSystem _speciesMutingSystem = default!; // Dusk Change: Emote sound muting
 
     private void CacheEmotes()
     {
@@ -163,16 +162,16 @@ public abstract partial class SharedChatSystem
         var param = audioParams ?? proto.GeneralParams ?? sound.Params;
 
         if (_net.IsServer) // TODO: replace this call with PlayPredicted when chat is predicted.
-        // Harmony Change Start - RMC14, Ports options to mute species sfx
+        // Start Dusk Change: Emote sound muting
         // _audio.PlayPvs(sound, uid, param);
         {
-            var filter = Filter.Pvs(uid).RemoveWhere(s => !_humanoidVoicelines.ShouldPlayEmote(uid, s));
+            var filter = Filter.Pvs(uid).RemoveWhere(s => !_speciesMutingSystem.ShouldPlayEmote(uid, s));
             if (filter.Count == 0)
                 return false;
 
             _audio.PlayEntity(sound, filter, uid, true, param);
         }
-        // Harmony Change End
+        // End Dusk Change
 
         return true;
     }

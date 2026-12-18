@@ -48,4 +48,9 @@ public sealed partial class RMCCVars
 
     public static readonly CVarDef<bool> RMCPlayVoicelinesVox =
         CVarDef.Create("rmc.play_voicelines_vox", true, CVar.REPLICATED | CVar.CLIENT | CVar.ARCHIVE); // Harmony change - Vox
+
+    // Start Dusk Change: Scurret
+    public static readonly CVarDef<bool> RMCPlayVoicelinesScurret =
+        CVarDef.Create("rmc.play_voicelines_scurret", true, CVar.REPLICATED | CVar.CLIENT | CVar.ARCHIVE);
+    // End Dusk Change
 }
