@@ -109,9 +109,9 @@
     program: 29
   - type: SwappableInstrument
     instrumentList:
-      "Overdrive": {29: 0}
-      "Distortion": {30: 0}
-      "Harmonics": {31: 0}
+      swappable-instrument-style-overdrive: {29: 0}
+      swappable-instrument-style-distortion: {30: 0}
+      swappable-instrument-style-harmonics: {31: 0}
   - type: Tag
     tags:
     - StringInstrument
