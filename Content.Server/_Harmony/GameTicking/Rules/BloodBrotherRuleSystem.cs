@@ -19,7 +19,6 @@ using Content.Shared.Database;
 using Content.Shared.Humanoid;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Mind;
-using Content.Shared.Mindshield.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.NPC.Systems;
 using Content.Shared.Popups;
@@ -28,6 +27,7 @@ using Content.Shared.Zombies;
 using Robust.Server.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.Mindshield;
 
 namespace Content.Server._Harmony.GameTicking.Rules;
 
@@ -40,6 +40,7 @@ public sealed partial class BloodBrotherRuleSystem : GameRuleSystem<BloodBrother
     [Dependency] private ActionsSystem _actionsSystem = default!;
     [Dependency] private AntagSelectionSystem _antagSystem = default!;
     [Dependency] private MindSystem _mindSystem = default!;
+    [Dependency] private MindShieldSystem _mindShieldSystem = default!;
     [Dependency] private MobStateSystem _mobStateSystem = default!;
     [Dependency] private NpcFactionSystem _npcFactionSystem = default!;
     [Dependency] private ObjectivesSystem _objectivesSystem = default!;
@@ -303,7 +304,8 @@ public sealed partial class BloodBrotherRuleSystem : GameRuleSystem<BloodBrother
             return false;
         }
 
-        if (HasComp<MindShieldComponent>(target))
+        _mindShieldSystem.GetMindshieldStatus(target, out var targetIsMindshielded, out var targetMindshieldIsVisible);
+        if (targetIsMindshielded)
         {
             errorMessage = "blood-brother-convert-failed-shielded";
             return false;
