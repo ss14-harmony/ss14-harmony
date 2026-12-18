@@ -50,9 +50,6 @@ uplink-defib-desc = A compact defibrillator. It can be used to revive your fello
 
 # Deception
 
-uplink-syndicate-id-name = Syndicate ID card
-uplink-syndicate-id-desc = A sleek black-and-red ID card with embossed Syndicate logo and syndicate access. Does not possess any Nanotrasen access. Limited to one ID per agent.
-
 # Disruption
 
 uplink-syndicate-access-config-name = Cybersun Configurator
@@ -86,6 +83,9 @@ uplink-syndiedrobe-flatpack-desc = A flatpack box containing a SyndieDrobe. Slay
 
 uplink-hyposhell-name = Box of hyposhells
 uplink-hyposhell-desc = A box containing four hyposhells, shotgun shells that can hold 7u of any chemical.
+
+uplink-rifle-gattar-name = Gattar Case
+uplink-rifle-gattar-desc = Contains a Gattar, contained in an appropriately themed guitar case. Mow down your foes and then play some tunes! Uses .20 rifle ammo.
 
 # Weapons
 

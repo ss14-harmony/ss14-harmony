@@ -8,6 +8,7 @@
     - id: UnknownShuttleManOWar
    #- id: UnknownShuttleInstigator # Disabled, Harmony
     - id: UnknownShuttleSyndicateReinforcement # Harmony
+    - id: UnknownShuttleNTQuark
 
 # Shuttle Game Rules
 

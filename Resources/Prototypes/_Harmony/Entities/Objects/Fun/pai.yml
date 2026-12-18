@@ -1,4 +1,4 @@
-﻿# Added by pAI Encryption and Atmospheric sensor
+﻿
 - type: entity
   parent: BaseMentalAction
   id: ActionPAIAtmosSensor
@@ -6,17 +6,14 @@
   description: Scan the environment or any nearby containers for gas levels.
   components:
   - type: Action
-    icon: { sprite: Objects/Specific/Atmos/gasanalyzer.rsi, state: icon }
     itemIconStyle: NoItem
+  - type: Sprite
+    sprite: Objects/Specific/Atmos/gasanalyzer.rsi
+    layers:
+    - state: icon
   - type: InstantAction
     event: !type:OpenUiActionEvent
       key: enum.GasAnalyzerUiKey.Key
-
-- type: entity
-  id: PAIEncryptionDummy
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: EncryptionKeyHolder
 
 - type: entity
   id: PAIAtmosSensorDummy
