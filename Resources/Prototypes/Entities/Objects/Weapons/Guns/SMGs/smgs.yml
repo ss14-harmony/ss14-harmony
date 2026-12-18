@@ -85,8 +85,12 @@
       map: ["enum.GunVisualLayers.Mag"]
   - type: Gun
     fireRate: 10
+    # Start harmony change - add sound to Atreides
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+      path: /Audio/_Harmony/Weapons/Guns/Gunshots/atreides_fire.ogg
+    #soundGunshot:
+    #  path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+    # End harmony change
   - type: MagazineVisuals
     magState: mag
     steps: 1
@@ -348,8 +352,12 @@
     maxAngle: 32
     availableModes:
     - FullAuto
+    # Start harmony change - add Atreides sound to briefcase gun
     soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+      path: /Audio/_Harmony/Weapons/Guns/Gunshots/atreides_fire.ogg
+    #soundGunshot:
+    #  path: /Audio/Weapons/Guns/Gunshots/atreides.ogg
+    # End harmony change
   - type: ChamberMagazineAmmoProvider
     autoEject: false
   - type: Appearance

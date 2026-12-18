@@ -34,8 +34,6 @@
   id: LecterFire
   files:
   - /Audio/_Harmony/Weapons/Guns/Gunshots/lecter_fire1.ogg
-  - /Audio/_Harmony/Weapons/Guns/Gunshots/lecter_fire2.ogg
-  - /Audio/_Harmony/Weapons/Guns/Gunshots/lecter_fire3.ogg
 
 # Used in /Entities/Objects/Weapons/Guns/Pistols/pistols.yml
 - type: soundCollection
