@@ -1,0 +1,29 @@
+- type: entity
+  id: MagazineCaselessRifle
+  parent: BaseMagazinePistolCaselessRifle
+  name: "taipan magazine (.25 caseless)"
+  description: "20-round magazine for the Taipan carbine. Intended to hold general-purpose kinetic ammunition."
+  components:
+  - type: Tag
+    tags:
+    - MagazineCaselessRifle
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - CartridgeCaselessRifle
+    proto: CartridgeCaselessRifle
+    capacity: 20
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _Harmony/Objects/Weapons/Guns/Ammunition/Magazine/CaselessRifle/taipan_mag.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance

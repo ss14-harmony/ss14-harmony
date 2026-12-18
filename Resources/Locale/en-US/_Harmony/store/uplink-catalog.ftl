@@ -9,6 +9,9 @@ uplink-rifle-bandit-desc = Contains the Bandit, a reliable semi-auto bullpup whi
 uplink-rifle-foamgun-name = Waffle Co. Astro Ace
 uplink-rifle-foamgun-desc = A stealthy rifle of unexpectedly good quality. Its fabricated exterior feels rugged, and its mechanisms are sturdy. Some call it a toy, others call it a tool. Everyone, however...calls it a weapon. Fires .30 rifle caliber rounds.
 
+uplink-rifle-taipan-name = Taipan Bundle
+uplink-rifle-taipan-desc = Contains the Taipan, a silenced carbine that features a deadly burst mode, bundled with 2 magazines. Uses .25 caseless ammo.
+
 # Explosive
 
 uplink-kudzu-grenade-name = Kudzu grenade
@@ -42,6 +45,9 @@ uplink-shotgun-drum-slug-desc = Shotgun drum with eight slug shells. Compatible 
 
 uplink-rifle-magazine-bandit-name = DMR Magazine (.30 rifle caseless)
 uplink-rifle-magazine-bandit-desc = Rifle magazine with 15 cartridges. Compatible with the Bandit.
+
+uplink-rifle-magazine-taipan-name = Rifle Magazine (.25 caseless)
+uplink-rifle-magazine-taipan-desc = Rifle magazine with 20 cartridges. Compatible with the Taipan.
 
 # Chemicals
 

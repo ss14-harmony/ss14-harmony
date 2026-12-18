@@ -141,7 +141,7 @@
   parent: ClothingBackpackDuffelSyndicateAmmo
   id: ClothingBackpackDuffelSyndicateAmmoFilled
   name: ammo bundle
-  description: "Reloading! Contains 4 magazines for the C-20r, 5 drums for the Bulldog, 2 ammo boxes for the L6 SAW, and 3 magazines for the Bandit." # Harmony change - changes ammo bundle description
+  description: "Reloading! Contains 4 magazines for the C-20r, 5 drums for the Bulldog, 2 ammo boxes for the L6 SAW, 2 magazines for the Taipan and 3 magazines for the Bandit." # Harmony change - changes ammo bundle description
   components:
   - type: EntityTableContainerFill
     containers:
@@ -158,9 +158,11 @@
         - id: MagazineShotgunSlug
         - id: MagazineLightRifleBox
           amount: 2
-        # Begin harmony change - adds bandit mags to ammo bundle
+        # Begin harmony change - adds bandit and taipan mags to ammo bundle
         - id: MagazineLightRifleCaseless
           amount: 3
+        - id: MagazineCaselessRifle
+          amount: 2
         # End harmony change
 
 - type: entity
