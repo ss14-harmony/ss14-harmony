@@ -13,7 +13,7 @@
                        FontColorOverride="{x:Static s:StyleNano.NanoGold}"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="RMCVoicelinesArachnid" Text="{Loc 'rmc-ui-audio-voicelines-arachnid'}" Margin="0 0 0 5" />
-                <!-- <CheckBox Name="RMCVoicelinesDiona" Text="{Loc 'rmc-ui-audio-voicelines-diona'}" Margin="0 0 0 5" /> --> <!--Box Change: Dionae use human voice sounds-->
+                <!-- <CheckBox Name="RMCVoicelinesDiona" Text="{Loc 'rmc-ui-audio-voicelines-diona'}" Margin="0 0 0 5" /> --> <!--Dusk Change: Dionae use human voice sounds-->
                 <CheckBox Name="RMCVoicelinesDwarf" Text="{Loc 'rmc-ui-audio-voicelines-dwarf'}" Margin="0 0 0 5" />
                 <!-- <CheckBox Name="RMCVoicelinesFelinid" Text="{Loc 'rmc-ui-audio-voicelines-felinid'}" Margin="0 0 0 5" /> --> <!--Harmony, No Felinids-->
                 <CheckBox Name="RMCVoicelinesHuman" Text="{Loc 'rmc-ui-audio-voicelines-human'}" Margin="0 0 0 5" />
@@ -26,7 +26,7 @@
                 <CheckBox Name="RMCVoicelinesFeroxi" Text="{Loc 'rmc-ui-audio-voicelines-feroxi'}" Margin="0 0 0 5" />
                 <CheckBox Name="RMCVoicelinesSkrell" Text="{Loc 'rmc-ui-audio-voicelines-skrell'}" Margin="0 0 0 5" /> --> <!--Harmony, No Rodentia, Feroxi, or Skrell-->
                 <CheckBox Name="RMCVoicelinesVox" Text="{Loc 'rmc-ui-audio-voicelines-vox'}" Margin="0 0 0 5" /> <!--Harmony, add Vox-->
-                <CheckBox Name="RMCVoicelinesScurret" Text="{Loc 'rmc-ui-audio-voicelines-scurret'}" Margin="0 0 0 5" /> <!--Box Change: Scurret-->
+                <CheckBox Name="RMCVoicelinesScurret" Text="{Loc 'rmc-ui-audio-voicelines-scurret'}" Margin="0 0 0 5" /> <!--Dusk Change: Scurret-->
                 
                 <Label Text="{Loc 'rmc-ui-emotes'}"
                        FontColorOverride="{x:Static s:StyleNano.NanoGold}"
@@ -45,7 +45,7 @@
                 <CheckBox Name="RMCEmotesFeroxi" Text="{Loc 'rmc-ui-audio-emotes-feroxi'}" Margin="0 0 0 5" />
                 <CheckBox Name="RMCEmotesSkrell" Text="{Loc 'rmc-ui-audio-emotes-skrell'}" Margin="0 0 0 5" /> --> <!--Harmony, No Rodentia, Feroxi, or Skrell-->
                 <CheckBox Name="RMCEmotesVox" Text="{Loc 'rmc-ui-audio-emotes-vox'}" Margin="0 0 0 5" /> <!--Harmony, add Vox-->
-                <CheckBox Name="RMCEmotesScurret" Text="{Loc 'rmc-ui-audio-emotes-scurret'}" Margin="0 0 0 5" /> <!--Box Change: Scurret-->
+                <CheckBox Name="RMCEmotesScurret" Text="{Loc 'rmc-ui-audio-emotes-scurret'}" Margin="0 0 0 5" /> <!--Dusk Change: Scurret-->
             </BoxContainer>
         </ScrollContainer>
         <ui:OptionsTabControlRow Name="Control" Access="Public" />

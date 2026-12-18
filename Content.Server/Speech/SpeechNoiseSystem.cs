@@ -5,7 +5,7 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Robust.Shared.Player; // Harmony - Use RMC14 to mute speechsounds
-using Content.Shared._Box.Audio; // Box Change: Speech sound muting
+using Content.Shared._Dusk.Audio; // Dusk Change: Speech sound muting
 
 namespace Content.Server.Speech
 {
@@ -14,7 +14,7 @@ namespace Content.Server.Speech
         [Dependency] private IGameTiming _gameTiming = default!;
         [Dependency] private IRobustRandom _random = default!;
         [Dependency] private SharedAudioSystem _audio = default!;
-        [Dependency] private readonly SpeciesMutingSystem _speciesMuting = default!; // Box Change: Speech sound muting
+        [Dependency] private readonly SpeciesMutingSystem _speciesMuting = default!; // Dusk Change: Speech sound muting
         public override void Initialize()
         {
             base.Initialize();
@@ -70,13 +70,13 @@ namespace Content.Server.Speech
 
             var sound = GetSpeechSound((uid, component), args.Message);
             component.LastTimeSoundPlayed = currentTime;
-            // Start Box Change: Speech sound muting
+            // Start Dusk Change: Speech sound muting
             //_audio.PlayPvs(sound, uid);
             var filter = Filter.Pvs(uid).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(uid, s));
             if (filter.Count == 0)
                 return;
             _audio.PlayEntity(sound, filter, uid, true);
-            // End Box Change
+            // End Dusk Change
         }
     }
 }

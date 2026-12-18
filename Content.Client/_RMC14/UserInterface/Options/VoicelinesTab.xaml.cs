@@ -15,7 +15,7 @@ public sealed partial class VoicelinesTab : Control
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesYourself, RMCEmotesYourself);
 
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesArachnid, RMCVoicelinesArachnid);
-        //Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDiona, RMCVoicelinesDiona); // Box Change: Dionae use human voice sounds
+        //Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDiona, RMCVoicelinesDiona); // Dusk Change: Dionae use human voice sounds
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDwarf, RMCVoicelinesDwarf);
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesFelinid, RMCVoicelinesFelinid); // Harmony - We don't have this
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesHuman, RMCVoicelinesHuman);
@@ -30,7 +30,7 @@ public sealed partial class VoicelinesTab : Control
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesSkrell, RMCVoicelinesSkrell);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesVox, RMCVoicelinesVox);
         // Harmony Change end
-        Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesScurret, RMCVoicelinesScurret); // Box Change: Scurret
+        Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesScurret, RMCVoicelinesScurret); // Dusk Change: Scurret
 
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesArachnid, RMCEmotesArachnid);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesDiona, RMCEmotesDiona);
@@ -48,7 +48,7 @@ public sealed partial class VoicelinesTab : Control
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesSkrell, RMCEmotesSkrell);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesVox, RMCEmotesVox);
         // Harmony Change end
-        Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesScurret, RMCEmotesScurret); // Box Change: Scurret
+        Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesScurret, RMCEmotesScurret); // Dusk Change: Scurret
 
         Control.Initialize(); // Harmony
     }

@@ -1,5 +1,5 @@
 //Based on RMC14 code found at https://github.com/RMC-14/RMC-14/blob/f365e04dd8d4053149ae324af773633ef287253f/Content.Shared/_RMC14/Voicelines/HumanoidVoicelinesSystem.cs
-//Renamespaced to _Box after a thorough rewrite.
+//Renamespaced to _Dusk after a thorough rewrite.
 using Content.Shared._RMC14.CCVar;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Interaction.Components;
@@ -10,7 +10,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Box.Audio;
+namespace Content.Shared._Dusk.Audio;
 
 /// <summary>
 /// System for muting speech, emote, and interaction sounds based on user options.
@@ -28,12 +28,12 @@ public sealed class SpeciesMutingSystem : EntitySystem
     private static readonly ProtoId<SpeechSoundsPrototype> SlimeVoice = "Slime";
     private static readonly ProtoId<SpeechSoundsPrototype> AvaliVoice = "MaleAvali";
     private static readonly ProtoId<SpeechSoundsPrototype> VulpkaninVoice = "Vulpkanin";
-    //private static readonly ProtoId<SpeechSoundsPrototype> RodentiaVoice = "Squeak"; // Harmony - Remove Box species
+    //private static readonly ProtoId<SpeechSoundsPrototype> RodentiaVoice = "Squeak"; // Harmony - Remove Dusk species
     private static readonly ProtoId<SpeechSoundsPrototype> VoxVoice = "Vox";
     private static readonly ProtoId<SpeechSoundsPrototype> ScurretVoice = "Wawa";
-    // private static readonly ProtoId<SpeechSoundsPrototype> IPCVoice = "Pai"; // Harmony - Remove Box species
+    // private static readonly ProtoId<SpeechSoundsPrototype> IPCVoice = "Pai"; // Harmony - Remove Dusk species
     //Thaven use human speech sounds.
-    //private static readonly ProtoId<SpeechSoundsPrototype> AllulaloVoice = "Allulalo"; // Harmony - Remove Box species
+    //private static readonly ProtoId<SpeechSoundsPrototype> AllulaloVoice = "Allulalo"; // Harmony - Remove Dusk species
 
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> ArachnidEmotes = ["UnisexArachnid"];
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> DionaEmotes = ["UnisexDiona"];
@@ -44,10 +44,10 @@ public sealed class SpeciesMutingSystem : EntitySystem
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> SlimeEmotes = ["FemaleSlime", "MaleSlime"];
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> AvaliEmotes = ["FemaleAvali", "MaleAvali"];
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> VulpkaninEmotes = ["FemaleVulpkanin", "MaleVulpkanin"];
-    //private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> RodentiaEmotes = ["FemaleRodentia", "MaleRodentia"]; // Harmony - Remove Box species
+    //private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> RodentiaEmotes = ["FemaleRodentia", "MaleRodentia"]; // Harmony - Remove Dusk species
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> VoxEmotes = ["UnisexVox"];
     private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> ScurretEmotes = ["Scurret"];
-    // Harmony Start - Remove Box Species
+    // Harmony Start - Remove Dusk Species
     //private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> IPCEmotes = ["UnisexIPC"];
     //private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> ThavenEmotes = ["MaleThaven"];
     //private static readonly HashSet<ProtoId<EmoteSoundsPrototype>> AllulaloEmotes = ["Allulalo"];
@@ -66,11 +66,11 @@ public sealed class SpeciesMutingSystem : EntitySystem
         [SlimeVoice] = RMCCVars.RMCPlayVoicelinesSlime,
         [AvaliVoice] = RMCCVars.RMCPlayVoicelinesAvali,
         [VulpkaninVoice] = RMCCVars.RMCPlayVoicelinesVulpkanin,
-        //[RodentiaVoice] = RMCCVars.RMCPlayVoicelinesRodentia, // Harmony - Remove Box species
+        //[RodentiaVoice] = RMCCVars.RMCPlayVoicelinesRodentia, // Harmony - Remove Dusk species
         [VoxVoice] = RMCCVars.RMCPlayVoicelinesVox,
         [ScurretVoice] = RMCCVars.RMCPlayVoicelinesScurret,
-        //[IPCVoice] = RMCCVars.RMCPlayVoicelinesIPC, // Harmony - Remove Box species
-        //[AllulaloVoice] = RMCCVars.RMCPlayVoicelinesAllulalo, // Harmony - Remove Box species
+        //[IPCVoice] = RMCCVars.RMCPlayVoicelinesIPC, // Harmony - Remove Dusk species
+        //[AllulaloVoice] = RMCCVars.RMCPlayVoicelinesAllulalo, // Harmony - Remove Dusk species
     };
 
     /// <summary>
@@ -87,12 +87,12 @@ public sealed class SpeciesMutingSystem : EntitySystem
         [SlimeEmotes] = RMCCVars.RMCPlayEmotesSlime,
         [AvaliEmotes] = RMCCVars.RMCPlayEmotesAvali,
         [VulpkaninEmotes] = RMCCVars.RMCPlayEmotesVulpkanin,
-        //[RodentiaEmotes] = RMCCVars.RMCPlayEmotesRodentia, // Harmony - Remove Box species
+        //[RodentiaEmotes] = RMCCVars.RMCPlayEmotesRodentia, // Harmony - Remove Dusk species
         [VoxEmotes] = RMCCVars.RMCPlayEmotesVox,
         [ScurretEmotes] = RMCCVars.RMCPlayEmotesScurret,
-        //[IPCEmotes] = RMCCVars.RMCPlayEmotesIPC, // Harmony - Remove Box species
-        //[ThavenEmotes] = RMCCVars.RMCPlayEmotesThaven, // Harmony - Remove Box species
-        //[AllulaloEmotes] = RMCCVars.RMCPlayEmotesAllulalo, // Harmony - Remove Box species
+        //[IPCEmotes] = RMCCVars.RMCPlayEmotesIPC, // Harmony - Remove Dusk species
+        //[ThavenEmotes] = RMCCVars.RMCPlayEmotesThaven, // Harmony - Remove Dusk species
+        //[AllulaloEmotes] = RMCCVars.RMCPlayEmotesAllulalo, // Harmony - Remove Dusk species
     };
 
     /// <summary>
