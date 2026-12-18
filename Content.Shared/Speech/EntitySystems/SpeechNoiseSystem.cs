@@ -36,7 +36,7 @@ public sealed partial class SpeechSoundSystem : EntitySystem
         // Start Dusk Change: Speech sound muting
         //_audio.PlayPvs(sound, ent);
         {
-            var filter = Filter.Pvs(ent).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(uid, s));
+            var filter = Filter.Pvs(ent).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(ent, s));
             if (filter.Count == 0)
                 return;
             _audio.PlayEntity(sound, filter, ent, true);

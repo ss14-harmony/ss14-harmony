@@ -185,9 +185,10 @@ public sealed partial class SpeciesMutingSystem : EntitySystem
         if (vocalizer.Comp.InteractSuccessSound != null)
         {
             if (vocalizer.Comp.InteractSuccessSound is SoundCollectionSpecifier specifier &&
-                specifier.Collection != null)
+                ProtoMan.Resolve(specifier.Collection, out var collection) &&
+                collection != null)
             {
-                collections.Add(specifier.Collection);
+                collections.Add(collection);
             }
             else
             {
@@ -198,9 +199,10 @@ public sealed partial class SpeciesMutingSystem : EntitySystem
         if (vocalizer.Comp.InteractFailureSound != null)
         {
             if (vocalizer.Comp.InteractFailureSound is SoundCollectionSpecifier specifier &&
-                specifier.Collection != null)
+                ProtoMan.Resolve(specifier.Collection, out var collection) &&
+                collection != null)
             {
-                collections.Add(specifier.Collection);
+                collections.Add(collection);
             }
             else
             {
