@@ -24,7 +24,7 @@ public sealed partial class InteractionPopupSystem : EntitySystem
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private INetManager _netMan = default!;
-    [Dependency] private readonly SpeciesMutingSystem _speciesMuting = default!; // Dusk Change: Mute wawas
+    [Dependency] private SpeciesMutingSystem _speciesMuting = default!; // Dusk Change: Mute wawas
 
     public override void Initialize()
     {

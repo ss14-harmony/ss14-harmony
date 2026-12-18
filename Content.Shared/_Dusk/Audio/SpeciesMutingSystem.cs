@@ -15,9 +15,9 @@ namespace Content.Shared._Dusk.Audio;
 /// <summary>
 /// System for muting speech, emote, and interaction sounds based on user options.
 /// </summary>
-public sealed class SpeciesMutingSystem : EntitySystem
+public sealed partial class SpeciesMutingSystem : EntitySystem
 {
-    [Dependency] private readonly INetConfigurationManager _config = default!;
+    [Dependency] private INetConfigurationManager _config = default!;
 
     private static readonly ProtoId<SpeechSoundsPrototype> ArachnidVoice = "Arachnid";
     //Dionae use human speech sounds.

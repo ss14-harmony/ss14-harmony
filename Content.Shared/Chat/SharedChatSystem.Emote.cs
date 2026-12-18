@@ -12,7 +12,7 @@ public abstract partial class SharedChatSystem
 {
     private FrozenDictionary<string, EmotePrototype> _wordEmoteDict = FrozenDictionary<string, EmotePrototype>.Empty;
 
-    [Dependency] private readonly SpeciesMutingSystem _speciesMutingSystem = default!; // Dusk Change: Emote sound muting
+    [Dependency] private SpeciesMutingSystem _speciesMutingSystem = default!; // Dusk Change: Emote sound muting
 
     private void CacheEmotes()
     {

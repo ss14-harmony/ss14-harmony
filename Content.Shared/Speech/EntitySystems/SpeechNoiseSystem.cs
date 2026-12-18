@@ -34,12 +34,12 @@ public sealed partial class SpeechSoundSystem : EntitySystem
         ent.Comp.LastTimeSoundPlayed = currentTime;
         if (_net.IsServer) // TODO: replace this call with PlayPredicted when chat is predicted.
         // Start Dusk Change: Speech sound muting
-        //_audio.PlayPvs(sound, uid);
+        //_audio.PlayPvs(sound, ent);
         {
-            var filter = Filter.Pvs(uid).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(uid, s));
+            var filter = Filter.Pvs(ent).RemoveWhere(s => !_speciesMuting.ShouldPlayVoicelines(uid, s));
             if (filter.Count == 0)
                 return;
-            _audio.PlayEntity(sound, filter, uid, true);
+            _audio.PlayEntity(sound, filter, ent, true);
         }
         // End Dusk Change
     }
