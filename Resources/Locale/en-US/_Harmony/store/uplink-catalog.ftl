@@ -7,7 +7,7 @@ uplink-rifle-bandit-name = Bandit Bundle
 uplink-rifle-bandit-desc = Contains the Bandit, a reliable semi-auto bullpup which fires devastating caseless rounds, bundled with 2 DMR magazines. Uses .30 rifle caseless ammo.
 
 uplink-rifle-taipan-name = Taipan Bundle
-uplink-rifle-taipan-desc = Contains the Taipan, a silenced carbine that features a deadly burst mode, bundled with 2 magazines. Uses .25 caseless ammo.
+uplink-rifle-taipan-desc = Contains the Taipan, a silenced carbine that features a deadly burst mode, bundled with 4 magazines. Uses .25 caseless ammo.
 
 # Explosive
 
