@@ -16,6 +16,7 @@
   - StationAiIconHouse
   - StationAiIconLizard
   - StationAiIconXenoQueen
+  - StationAiIconSolus
 # Harmony Addition Ends
 
 - type: stationAiCustomizationGroup
