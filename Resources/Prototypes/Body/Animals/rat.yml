@@ -31,15 +31,15 @@
       containers:
         body_organs: !type:AllSelector
           children:
-          - id: OrganHumanLungs
-          - id: OrganHumanHeart
+          - id: OrganAnimalLungs
+          - id: OrganAnimalHeart
           - id: OrganRatKingStomach
-          - id: OrganHumanLiver
-          - id: OrganHumanKidneys
+          - id: OrganAnimalLiver
+          - id: OrganAnimalKidneys
 
 # Gives ratking its own stomach, royalty capiche??
 - type: entity
-  parent: [ OrganRatKingStomachBase, OrganSpriteHumanInternal ]
+  parent: [ OrganRatKingStomachBase, OrganSpriteHumanInternal, OrganHumanMetabolizer ]
   id: OrganRatKingStomach
   components:
   - type: Metabolizer
