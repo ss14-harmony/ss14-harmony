@@ -1,6 +1,6 @@
 - type: entity
   abstract: true
-  parent: [SolutionTank, SolutionGinormous, BaseWallmountMetallic]
+  parent: [SolutionTank, SolutionGinormous, BaseWallmountMetallic, StructureHealthContainerFlimsy]
   id: BaseDispenser
   components:
   - type: Sprite
@@ -24,15 +24,13 @@
         solution: tank
     - trigger:
         !type:DamageTrigger
-        damage: 10
+        damage: 20
       behaviors:
       - !type:SpillBehavior
         solution: tank
       - !type:PlaySoundBehavior
         sound:
           collection: MetalBreak
-      - !type:DoActsBehavior
-        acts: ["Destruction"]
   - type: DrainableSolution
     solution: tank
   - type: ReagentTank
@@ -56,9 +54,10 @@
     fillBaseName: fill-
   - type: Solution
     solution:
+      maxVol: 3000 # Harmony Change - Originally 690 from parent entity
       reagents:
       - ReagentId: SpaceCleaner
-        Quantity: 960
+        Quantity: 3000 # Harmony Change - Originally 960 during solution change
 
 - type: entity
   parent: BaseDispenser
