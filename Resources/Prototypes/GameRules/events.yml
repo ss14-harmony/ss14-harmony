@@ -259,7 +259,7 @@
   id: SpaceChangelingSpawn
   components:
   - type: StationEvent
-    weight: 6
+    weight: 3.5 # Harmony Change, 6 -> 3.5
     earliestStart: 20 # can start early since lings need time to start doing stuff
     reoccurrenceDelay: 40
     minimumPlayers: 20
