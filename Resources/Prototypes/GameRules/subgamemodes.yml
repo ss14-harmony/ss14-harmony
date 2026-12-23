@@ -21,10 +21,10 @@
     antags:
     - !type:LinearAntagCount
       proto: Thief
-      playerRatio: 20
+      playerRatio: 16 # Harmony Change, 20 -> 16
       range:
         min: 1
-        max: 3
+        max: 2 # Harmony Change, 3 -> 2
   - type: DynamicRuleCost
     cost: 75
   - type: GameRule
@@ -48,10 +48,10 @@
     antags:
     - !type:LinearAntagCount
       proto: Changeling
-      playerRatio: 15
+      playerRatio: 17 # Harmony Change, 15 -> 17
       range:
         min: 1
-        max: 3
+        max: 2 # Harmony Change, 3 -> 2
   - type: AntagRandomObjectives
     sets:
     - groups: ChangelingObjectiveGroupDevourDummy
