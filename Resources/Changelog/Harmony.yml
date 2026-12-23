@@ -1,11 +1,4 @@
 ﻿Entries:
-- author: FluffMe
-  changes:
-  - message: Red phone is now an intercom for CentCom channel.
-    type: Tweak
-  id: 106
-  time: '2024-10-05T10:40:58.0000000+00:00'
-  url: https://github.com/ss14-harmony/ss14-harmony/pull/106
 - author: DieselMohawk
   changes:
   - message: Added HoP Turtleneck Skirt variant.
@@ -3784,3 +3777,19 @@
   id: 1476
   time: '2026-12-18T22:34:35.0000000+00:00'
   url: https://github.com/ss14-harmony/ss14-harmony/pull/1539
+- author: Llfiend
+  changes:
+  - message: Nukies now roll 2 operatives at 32 readies, as opposed to 40.
+    type: Tweak
+  - message: Roundstart zombies, thieves and bloodbound roll less frequently.
+    type: Tweak
+  - message: Roundstart changelings roll more frequently, and midround changelings
+      roll less frequently.
+    type: Tweak
+  - message: Less players needed when calculating how many thieves to spawn.
+    type: Tweak
+  - message: A maximum of 2 lings can spawn, down from 3.
+    type: Tweak
+  id: 1477
+  time: '2026-12-23T19:54:18.0000000+00:00'
+  url: https://github.com/ss14-harmony/ss14-harmony/pull/1576
