@@ -265,3 +265,81 @@
     back:
     - TowelColorWhite
   groupBy: "towels"
+
+# Drinks
+- type: loadout
+  id: DrinkMug
+  storage:
+    back:
+    - DrinkMug
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugBlack
+  storage:
+    back:
+    - DrinkMugBlack
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugBlue
+  storage:
+    back:
+    - DrinkMugBlue
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugGreen
+  storage:
+    back:
+    - DrinkMugGreen
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugDog
+  storage:
+    back:
+    - DrinkMugDog
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugHeart
+  storage:
+    back:
+    - DrinkMugHeart
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugMetal
+  storage:
+    back:
+    - DrinkMugMetal
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugMoebius
+  storage:
+    back:
+    - DrinkMugMoebius
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugOne
+  storage:
+    back:
+    - DrinkMugOne
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugRainbow
+  storage:
+    back:
+    - DrinkMugRainbow
+  groupBy: "drinks"
+
+- type: loadout
+  id: DrinkMugRed
+  storage:
+    back:
+    - DrinkMugRed
+  groupBy: "drinks"
