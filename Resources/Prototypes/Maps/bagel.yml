@@ -44,7 +44,7 @@
             Paramedic: [ 0, 1 ]
             MedicalIntern: [ 0, 2 ]
             # Science (6)
-            Scientist: [ 2, 4 ]
+            Scientist: [ 2, 3 ] # Harmony change - From 2, 4 to 2, 3
             ResearchAssistant: [ 0, 2 ]
             # Security (11)
             Warden: [ 1, 1 ]
