@@ -170,6 +170,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
             return;
 
         ChatInput.ChannelSelector.Select(toSelect);
+        _controller.CurrentChannel = toSelect; // DeltaV - Alt Chat Indicators
     }
 
     /// <summary>
@@ -211,7 +212,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         _controller.UpdateSelectedChannel(this);
 
         // Warn typing indicator about change
-        _controller.NotifyChatTextChange();
+        _controller.NotifySpecificChatTextChange(SelectedChannel); // DeltaV - Alt Chat Indicators
 
         // Update the typing preview speech bubble above character's head.
         _controller.UpdateTypingPreview(this);
@@ -220,6 +221,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
     private void OnFocusEnter(LineEditEventArgs args)
     {
         // Warn typing indicator about focus
+        _controller.CurrentChannel = SelectedChannel; // DeltaV - Alt Chat Indicators
         _controller.NotifyChatFocus(true);
 
         // Update the typing preview speech bubble above character's head.
