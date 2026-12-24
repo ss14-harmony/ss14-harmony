@@ -56,6 +56,25 @@
   categories:
   - UplinkWeaponry
 
+- type: listing
+  id: UplinkRifleTaipan
+  name: uplink-rifle-taipan-name
+  description: uplink-rifle-taipan-desc
+  productEntity: ClothingBackpackDuffelSyndicateFilledTaipan
+  icon: { sprite: /Textures/_Harmony/Objects/Weapons/Guns/Rifles/taipan.rsi, state: icon }
+  discountCategory: rareDiscounts
+  discountDownTo:
+    Telecrystal: 16
+  cost:
+    Telecrystal: 19
+  categories:
+  - UplinkWeaponry
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
+
 # Explosives
 
 - type: listing
@@ -177,6 +196,22 @@
     Telecrystal: 2
   categories:
   - UplinkAmmo
+
+- type: listing
+  id: UplinkRifleTaipanMagazine
+  name: uplink-rifle-magazine-taipan-name
+  description: uplink-rifle-magazine-taipan-desc
+  icon: { sprite: /Textures/_Harmony/Objects/Weapons/Guns/Ammunition/Magazine/CaselessRifle/taipan_mag.rsi, state: icon }
+  productEntity: MagazineCaselessRifle
+  cost:
+    Telecrystal: 2
+  categories:
+  - UplinkAmmo
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
 
 # Chemicals
 
