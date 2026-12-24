@@ -127,7 +127,7 @@
 - type: listing
   id: UplinkProximityMine
   name: uplink-proximity-mine-name-harmony # Harmony Change - Unjoblock Wet floor sign mines
-  description: uplink-proximity-mine-desc-harmony # Harmony Change - Unjoblock Wet floor sign mines
+  description: uplink-proximity-mine-desc
   productEntity: WetFloorSignMineExplosive
   discountCategory: rareDiscounts
   discountDownTo:
