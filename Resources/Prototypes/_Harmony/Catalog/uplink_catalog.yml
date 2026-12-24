@@ -91,6 +91,24 @@
       components:
       - SurplusBundle
 
+- type: listing
+  id: UplinkProximityMine
+  name: uplink-proximity-mine-name
+  description: uplink-proximity-mine-desc
+  productEntity: WetFloorSignMineExplosive
+  discountCategory: rareDiscounts
+  discountDownTo:
+    Telecrystal: 2
+  cost:
+    Telecrystal: 5 # was 4, with my buff made it 5 to be closer to minibomb -panzer
+  categories:
+  - UplinkExplosives
+  conditions:
+  - !type:BuyerWhitelistCondition
+    blacklist:
+      components:
+      - SurplusBundle
+
 # The Pizzabomb is visually identical to the non-bomb version to avoid (more) accidents it comes in an informative
 # packaging when acquired from a surplus crate.
 - type: listing
