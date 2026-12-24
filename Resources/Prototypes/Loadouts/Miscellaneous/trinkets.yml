@@ -267,6 +267,7 @@
   groupBy: "towels"
 
 # Drinks
+# Harm change -> add drinks to loadouts
 - type: loadout
   id: DrinkMug
   storage:
