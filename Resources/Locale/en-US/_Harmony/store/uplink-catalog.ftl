@@ -29,8 +29,8 @@ uplink-X4-bundle-desc = A bag containing 4 X-4s, perfect for going all in on sab
 uplink-foam-grenade-stinger-name = Waffle Co. Stinger Grenade
 uplink-foam-grenade-stinger-desc = Waffle Co.'s latest in deceptive weapons technology. Decieve your foes with this stealthy stinger grenade!
 
-uplink-proximity-mine-name = Wet Floor Sign Mine
-uplink-proximity-mine-desc = A throwable mine disguised as a wet floor sign. Detonates on contact with almost anything, safety always off.
+uplink-proximity-mine-name-harmony = Wet Floor Sign Mine
+uplink-proximity-mine-desc-harmony = A throwable mine disguised as a wet floor sign. Detonates on contact with almost anything, safety always off.
 
 # Ammo
 
