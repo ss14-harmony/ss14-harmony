@@ -6,8 +6,11 @@
     TraitorObjectiveGroupKill: 1
     TraitorObjectiveGroupState: 1 #As in, something about your character. Alive, dead, arrested, gained an ability...
     TraitorObjectiveGroupSocial: 0.5 # Harmony. Change: 1 -> 0.5 #Involves helping/harming others without killing them or stealing their stuff\
-    TraitorObjectiveGroupSabotage: 1
-    TraitorObjectiveGroupOther: 1
+  # Start Harmony Change - Reassigns the new objectives into their own group, instead of splitting them up
+  # TraitorObjectiveGroupSabotage: 1
+  # TraitorObjectiveGroupOther: 1
+    TraitorObjectiveGroupUnique: 0.5
+  # End Harmony Change
 
 - type: weightedRandom
   id: TraitorObjectiveGroupSteal
@@ -80,6 +83,7 @@
   weights:
     HeadCloakStealCollectionObjective: 1                #command
     HeadBedsheetStealCollectionObjective: 1
+    HeadHardsuitStealCollectionObjective: 1
     StampStealCollectionObjective: 1
     DoorRemoteStealCollectionObjective: 1
     OfficerHandgunsStealCollectionObjective: 1         #sec
@@ -152,8 +156,8 @@
 - type: weightedRandom
   id: ChangelingObjectiveGroupDevour
   weights:
-    ChangelingUniqueIdentityObjective: 1
-    # eventually: devour most
+    ChangelingDevouredCountObjective: 1
+    ChangelingMostDevouredObjective: 1
 
 - type: weightedRandom
   id: ChangelingObjectiveGroupEscapeDummy
@@ -164,8 +168,8 @@
   id: ChangelingObjectiveGroupEscape
   weights:
     ChangelingSurviveObjective: 0.5
-    ChangelingEscapeIdentityObjective: 1
-    # eventually: escape as a job/dept
+    ChangelingEscapeDepartmentObjective: 1.0
+    ChangelingEscapeIdentityObjective: 1.5
 
 - type: weightedRandom
   id: ChangelingObjectiveGroupKillDummy
