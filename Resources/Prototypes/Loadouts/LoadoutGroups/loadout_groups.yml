@@ -67,6 +67,23 @@
   - SilverRing # Harmony
   - GoldRing # Harmony
   - TapeRecorder # DeltaV / Harmony
+  # Start harm change - mugs and flasks
+  - DrinkMug
+  - DrinkMugBlack
+  - DrinkMugBlue
+  - DrinkMugGreen
+  - DrinkMugDog
+  - DrinkMugHeart
+  - DrinkMugMetal
+  - DrinkMugMoebius
+  - DrinkMugOne
+  - DrinkMugRainbow
+  - DrinkMugRed
+  - DrinkShinyFlask
+  - DrinkMREFlask
+  - DrinkFlaskOld
+  - DrinkLithiumFlask
+
 
 - type: loadoutGroup
   id: AssistiveItems
