@@ -84,7 +84,7 @@
   - DrinkMREFlask
   - DrinkFlaskOld
   - DrinkLithiumFlask
-
+# End harm change - mugs and flasks
 
 - type: loadoutGroup
   id: AssistiveItems
