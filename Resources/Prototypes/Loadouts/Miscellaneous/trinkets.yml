@@ -265,3 +265,117 @@
     back:
     - TowelColorWhite
   groupBy: "towels"
+
+# Mugs
+- type: loadout
+  id: DrinkMug
+  storage:
+    back:
+    - DrinkMug
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugBlack
+  storage:
+    back:
+    - DrinkMugBlack
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugBlue
+  storage:
+    back:
+    - DrinkMugBlue
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugGreen
+  storage:
+    back:
+    - DrinkMugGreen
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugDog
+  storage:
+    back:
+    - DrinkMugDog
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugHeart
+  storage:
+    back:
+    - DrinkMugHeart
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugMetal
+  storage:
+    back:
+    - DrinkMugMetal
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugMoebius
+  storage:
+    back:
+    - DrinkMugMoebius
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugOne
+  storage:
+    back:
+    - DrinkMugOne
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugRainbow
+  storage:
+    back:
+    - DrinkMugRainbow
+  groupBy: "mugs"
+
+- type: loadout
+  id: DrinkMugRed
+  storage:
+    back:
+    - DrinkMugRed
+  groupBy: "mugs"
+
+# Flasks
+- type: loadout
+  id: DrinkFlaskBar
+  storage:
+    back:
+    - DrinkFlaskBar
+  groupBy: "flasks"
+
+- type: loadout
+  id: DrinkShinyFlask
+  storage:
+    back:
+    - DrinkShinyFlask
+  groupBy: "flasks"
+
+- type: loadout
+  id: DrinkMREFlask
+  storage:
+    back:
+    - DrinkMREFlask
+  groupBy: "flasks"
+
+- type: loadout
+  id: DrinkFlaskOld
+  storage:
+    back:
+    - DrinkFlaskOld
+  groupBy: "flasks"
+
+- type: loadout
+  id: DrinkLithiumFlask
+  storage:
+    back:
+    - DrinkLithiumFlask
+  groupBy: "flasks"
