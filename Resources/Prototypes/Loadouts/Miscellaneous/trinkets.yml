@@ -346,6 +346,13 @@
 
 # Flasks
 - type: loadout
+  id: DrinkFlaskBar
+  storage:
+    back:
+    - DrinkFlaskBar
+  groupBy: "flasks"
+
+- type: loadout
   id: DrinkShinyFlask
   storage:
     back:
