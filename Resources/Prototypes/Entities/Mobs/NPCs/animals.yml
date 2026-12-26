@@ -436,6 +436,7 @@
   - type: Tag
     tags:
     - VimPilot
+  - type: PleebnarGibbable # imp edit
 
 - type: entity
   name: slug
@@ -486,6 +487,7 @@
       reagents:
       - ReagentId: Blood
         Quantity: 50
+  - type: PleebnarGibbable # imp edit
 
 - type: entity
   name: frog
@@ -557,6 +559,7 @@
       behaviors:
       - !type:GibBehavior
         recursive: false
+  - type: PleebnarGibbable # imp edit
 
 # Would be cool to have some functionality for the parrot to be able to sit on stuff
 - type: entity
@@ -1657,6 +1660,7 @@
   components:
   - type: ReplacementAccent
     accent: nymph
+  - type: PleebnarGibbable # imp edit, if tupid then pleebnar meal
 
 - type: entity
   name: reindeer buck

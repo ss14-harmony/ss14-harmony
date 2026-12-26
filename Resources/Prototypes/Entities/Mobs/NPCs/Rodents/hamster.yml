@@ -154,3 +154,4 @@
     description: ghost-role-information-hamster-description
     rules: ghost-role-information-nonantagonist-rules
   - type: GhostTakeoverAvailable
+  - type: PleebnarGibbable # imp edit
