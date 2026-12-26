@@ -158,7 +158,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
                 MaxWidth = 300
             });
 
-        else if (unrevivable)
+        else if (unrevivable){
         // End Box Change
             AlertsContainer.AddChild(new RichTextLabel
             {
