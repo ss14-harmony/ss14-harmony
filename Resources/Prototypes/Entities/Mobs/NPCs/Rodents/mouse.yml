@@ -167,6 +167,7 @@
     mindRoles:
     - MindRoleGhostRoleFreeAgentHarmless
   - type: GhostTakeoverAvailable
+  - type: PleebnarGibbable # imp edit
 
 - type: entity
   parent: MobMouse
