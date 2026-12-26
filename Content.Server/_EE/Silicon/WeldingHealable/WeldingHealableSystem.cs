@@ -17,11 +17,11 @@
 
 // public sealed class WeldingHealableSystem : SharedWeldingHealableSystem
 // {
-//     [Dependency] private readonly SharedToolSystem _toolSystem = default!;
-//     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
-//     [Dependency] private readonly SharedPopupSystem _popup = default!;
-//     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;
-//     [Dependency] private readonly BloodstreamSystem _bloodstream = default!; // DeltaV
+//     [Dependency] private SharedToolSystem _toolSystem = default!;
+//     [Dependency] private DamageableSystem _damageableSystem = default!;
+//     [Dependency] private SharedPopupSystem _popup = default!;
+//     [Dependency] private SharedSolutionContainerSystem _solutionContainer = default!;
+//     [Dependency] private BloodstreamSystem _bloodstream = default!; // DeltaV
 
 //     public override void Initialize()
 //     {

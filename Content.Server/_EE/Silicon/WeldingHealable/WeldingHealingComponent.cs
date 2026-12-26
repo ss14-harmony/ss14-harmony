@@ -25,8 +25,10 @@ namespace Content.Server._EE.Silicon.WeldingHealing
         [DataField]
         public float bleedingModifier = 0.0f;
 
-        [DataField(customTypeSerializer:typeof(PrototypeIdSerializer<ToolQualityPrototype>))]
-        public string QualityNeeded = "Welding";
+// Box Change start - ProtoId instead of PrototypeIdSerialzer<>
+        [DataField]
+        public ProtoId<ToolQualityPrototype> QualityNeeded = "Welding"; 
+// Box Change end
 
         /// <summary>
         ///     The fuel amount needed to repair physical related damage
