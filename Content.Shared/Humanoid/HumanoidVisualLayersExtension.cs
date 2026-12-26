@@ -35,6 +35,8 @@ namespace Content.Shared.Humanoid
                     yield return HumanoidVisualLayers.HeadBase; // Starcup: Added for IPCs
                     yield return HumanoidVisualLayers.Head;
                     yield return HumanoidVisualLayers.Eyes;
+                    yield return HumanoidVisualLayers.Eyelids;
+                    yield return HumanoidVisualLayers.OverEyes;
                     yield return HumanoidVisualLayers.HeadSide;
                     yield return HumanoidVisualLayers.HeadTop;
                     yield return HumanoidVisualLayers.Hair;
