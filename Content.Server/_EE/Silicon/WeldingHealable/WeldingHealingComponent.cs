@@ -1,6 +1,6 @@
 using Content.Shared.Damage;
 using Content.Shared.Tools;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Robust.Shared.Prototypes;
 
 namespace Content.Server._EE.Silicon.WeldingHealing
 {
