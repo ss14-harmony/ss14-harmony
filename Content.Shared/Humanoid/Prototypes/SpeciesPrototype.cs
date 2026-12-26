@@ -125,4 +125,5 @@ public enum SpeciesNaming : byte
     FirstLast,
     FirstDashFirst,
     TheFirstofLast,
+    FirstDashLast, // Box Change - Goobstation - IPCs
 }

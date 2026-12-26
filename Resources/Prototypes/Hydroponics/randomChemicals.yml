@@ -10,6 +10,11 @@
     - HeartbreakerToxin
     - Honk
     - BuzzochloricBees
+#Box Change Start - Adds Synthchems to Botany Mutations
+    - SmartMetal
+    - Surge
+#Box Change End - Adds Synthchems to Botany Mutations
+  - quantity: 5
   - quantity: 5 # Evil chems
     weight: 1
     reagents:
@@ -20,8 +25,31 @@
     - TearGas
     - Lipolicide
     - Benzene
+#Box Change Start - Adds Synthchems to Botany Mutations
+    - Cryosilicate
+    - ThermalPaste
+    - WeedDotExe
+# Box Change End - Adds Synthchems to Botany Mutations
+  - quantity: 5
+    weight: 2
+    reagents:
+    - Desoxyephedrine
+    - ChloralHydrate
+    - Ipecac
+    - Hyronalin
+    - Pax
+    - Cryoxadone
+    - Ethylredoxrazine
+    - Dylovene
+    - Histamine
+    - Blood
+    - WeldingFuel
+    - Mercury
+    - Silver
     - Phenol
     - Bleach
+    - Mannitol
+    - RoutineMaintenance #Box Change Start - Adds Synthchems to Botany Mutations
     - Pax
   - quantity: 5 # Medical chems
     weight: 2

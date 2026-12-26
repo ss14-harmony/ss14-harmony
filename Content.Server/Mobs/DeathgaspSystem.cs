@@ -1,6 +1,8 @@
 using Content.Server.Chat.Systems;
 using Content.Shared.Mobs;
 using Content.Shared.Speech.Muting;
+using Robust.Shared.Prototypes;
+using Content.Shared._EE.Silicon.Components; // Box Change - For IPC Deathgasps
 using Content.Shared.StatusEffectNew;
 
 namespace Content.Server.Mobs;
@@ -17,6 +19,12 @@ public sealed partial class DeathgaspSystem : SharedDeathgaspSystem
     [SubscribeLocalEvent]
     private void OnMobStateChanged(Entity<DeathgaspComponent> ent, ref MobStateChangedEvent args)
     {
+
+        // Box Change Start - Allows IPCs to deathgasp
+        if (HasComp<SiliconComponent>(uid) && args.NewMobState == MobState.Dead)
+            Deathgasp(uid, component);
+        // Box Change End - Allows IPCs to deathgasp
+
         // don't deathgasp if they arent going straight from crit to dead
         if (args.NewMobState != MobState.Dead || args.OldMobState != MobState.Critical)
             return;

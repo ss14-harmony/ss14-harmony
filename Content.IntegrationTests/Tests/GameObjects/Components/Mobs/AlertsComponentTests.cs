@@ -82,12 +82,19 @@ public sealed class AlertsComponentTests : GameTest
                 return null;
             }
 
-            // we should be seeing 3 alerts - our health, and the 2 debug alerts, in a specific order.
-            Assert.That(clientAlertsUI.AlertContainer.ChildCount, Is.GreaterThanOrEqualTo(3));
-            var alertControls = clientAlertsUI.AlertContainer.Children.Select(c => (AlertControl)c);
-            var alertIDs = alertControls.Select(ac => ac.Alert.ID).ToArray();
-            var expectedIDs = new[] { HumanHealth, Debug1, Debug2 };
-            Assert.That(alertIDs, Is.SupersetOf(expectedIDs));
+                // we should be seeing 3 alerts - our health, and the 2 debug alerts, in a specific order.
+                Assert.That(clientAlertsUI.AlertContainer.ChildCount, Is.GreaterThanOrEqualTo(3));
+                var alertControls = clientAlertsUI.AlertContainer.Children.Select(c => (AlertControl) c);
+                var alertIDs = alertControls.Select(ac => ac.Alert.ID).ToArray();
+                // Box Change Start - Starcup/Goobstation - IPC have IpcHealth instead of HumanHealth
+                // var expectedIDs = new[] { "HumanHealth", "Debug1", "Debug2" };
+                // Assert.That(alertIDs, Is.SupersetOf(expectedIDs));
+                var expectedDebugIDs = new[] { "Debug1", "Debug2" };
+                var expectedHealthIDs = new[] { "IpcHealth", "HumanHealth" };
+
+                Assert.That(alertIDs, Is.SupersetOf(expectedDebugIDs));
+                Assert.That(alertIDs, Has.Some.Matches<string>(item => expectedHealthIDs.Contains(item)));
+                // Box Change End
         });
 
         await Server.WaitAssertion(() =>

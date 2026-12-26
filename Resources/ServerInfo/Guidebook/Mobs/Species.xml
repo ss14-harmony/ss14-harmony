@@ -16,6 +16,7 @@
     <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Slime Person"/>
     <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
     <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Vulpkanin"/>
+    <GuideEntityEmbed Entity="AppearanceIPC" Caption="I.P.C."/> <!--Box-->
   </Box>
 
 </Document>

@@ -321,6 +321,7 @@
     - Sap
     - SulfurBlood
     - SynthBlood # Imp
+    - IPCOil # Box
 
 - type: entity
   parent: BaseXenoArtifactTrigger
