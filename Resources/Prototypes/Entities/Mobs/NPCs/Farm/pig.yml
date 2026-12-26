@@ -68,3 +68,4 @@
   - type: HTN
     rootTask:
       task: RuminantCompound
+  - type: PleebnarGibbable # imp edit, do we want pigs to explode? I do.
