@@ -141,6 +141,19 @@
       tags:
       - NukeOpsUplink
 
+- type: listing
+  id: UplinkFoamGrenadeStinger
+  name: uplink-foam-grenade-stinger-name
+  description: uplink-foam-grenade-stinger-desc
+  productEntity: FoamGrenadeStinger
+  discountCategory: usualDiscounts
+  discountDownTo:
+    Telecrystal: 1
+  cost:
+    Telecrystal: 2
+  categories:
+  - UplinkExplosives
+
 # Ammo
 
 # For the Blood-Red Energy Carbine
@@ -190,19 +203,6 @@
       - SurplusBundle
 
 # Deception
-
-- type: listing
-  id: UplinkSyndicateIDHarmony
-  name: uplink-syndicate-id-name
-  description: uplink-syndicate-id-desc
-  productEntity: SyndicateIDCard
-  cost:
-    Telecrystal: 1
-  categories:
-  - UplinkDeception
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
 
 # Disruption
 
@@ -333,6 +333,24 @@
     - Bartender
     - Zookeeper
 
+- type: listing
+  id: UplinkRifleGattar
+  name: uplink-rifle-gattar-name
+  description: uplink-rifle-gattar-desc
+  productEntity: GattarCaseSyndicateFilledGattar
+  icon: { sprite: /Textures/_Harmony/Objects/Weapons/Guns/Rifles/gattar.rsi, state: icon }
+  discountCategory: rareDiscounts
+  discountDownTo:
+    Telecrystal: 12
+  cost:
+    Telecrystal: 16
+  categories:
+  - UplinkJob
+  conditions:
+  - !type:BuyerJobCondition
+    whitelist:
+    - Musician
+
 # Weapons
 
 - type: listing
@@ -347,4 +365,3 @@
     Telecrystal: 5
   categories:
   - UplinkWeaponry
- 

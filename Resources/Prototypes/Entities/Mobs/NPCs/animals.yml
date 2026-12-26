@@ -1,6 +1,6 @@
 - type: entity
   name: bat
-  parent: [ SimpleMobBase, FlyingMobBase, MobCombat, BaseSlicingRefinable, MobNightVision ]
+  parent: [ SimpleMobBase, FlyingMobBase, MobCombat, BaseSlicingRefinableButchering, MobNightVision ]
   id: MobBat
   description: Some cultures find them terrifying, others crunchy on the teeth.
   components:
@@ -952,7 +952,7 @@
 
 - type: entity
   name: crab
-  parent: [ SimpleMobBase, BaseMobHemocyanin, BaseSlicingRefinable ]
+  parent: [ SimpleMobBase, BaseMobHemocyanin, BaseSlicingRefinableButchering, BaseMobDestructible ]
   id: MobCrab
   description: A folk legend goes around that his claw snaps spacemen out of existence over distasteful remarks. Be polite and tolerant for your own safety.
   components:
@@ -1018,314 +1018,10 @@
     rootTask:
       task: RuminantCompound
 
-- type: entity
-  name: goat
-  parent: [ BaseMobRuminant, SimpleMobBase, BaseSlicingRefinable ]
-  id: MobGoat
-  description: Her spine consists of long sharp segments, no wonder she is so grumpy.
-  components:
-  - type: Sprite
-    drawdepth: Mobs
-    layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: goat
-      sprite: Mobs/Animals/goat.rsi
-  - type: Fixtures
-    fixtures:
-      fix1:
-        shape:
-          !type:PhysShapeCircle
-          radius: 0.35
-        density: 150
-        mask:
-        - MobMask
-        layer:
-        - MobLayer
-  - type: Tag
-    tags:
-    # let moths eat wool directly
-    - ClothMade
-    - DoorBumpOpener
-    - Goat
-  - type: Reproductive
-    partnerWhitelist:
-      tags:
-      - Goat
-    offspring:
-    - id: MobGoat
-  - type: ReproductivePartner
-  - type: Appearance
-  - type: DamageStateVisuals
-    states:
-      Alive:
-        Base: goat
-      Critical:
-        Base: dead
-      Dead:
-        Base: dead
-  - type: SolutionManager
-    solutions:
-    - SolutionUdderGoat
-    - SolutionWool
-  - type: Udder
-    reagentId: MilkGoat
-    quantityPerUpdate: 25
-    growthDelay: 20
-  - type: ExaminableHunger
-  - type: Wooly
-  - type: Edible
-    destroyOnEmpty: false
-    solution: wool
-    requiresSpecialDigestion: true
-    requireDead: false
-  - type: FlavorProfile
-    flavors:
-    - fiber
-  - type: ToolRefinable
-    refineResult:
-    - id: FoodMeat
-      amount: 4
-  - type: Grammar
-    attributes:
-      gender: female # Here because of UdderComponent
-  - type: Speech
-    speechSounds: Goat
-    speechVerb: Goat
-  - type: Vocal
-    emoteSounds: Goat
-  - type: BleatingAccent
-  - type: InteractionPopup
-    successChance: 0.2
-    interactSuccessString: petting-success-goat
-    interactFailureString: petting-failure-goat
-    interactSuccessSpawn: EffectHearts
-    interactSuccessSound:
-      path: /Audio/Animals/goat_bah.ogg
-  - type: NpcFactionMember
-    factions:
-    - Passive
-  - type: NPCRetaliation
-    attackMemoryLength: 5
-  - type: FactionException
-  - type: HTN
-    rootTask:
-      task: RuminantHostileCompound
-
-- type: entity
-  parent: SolutionUdder
-  id: SolutionUdderGoat
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: MilkGoat
-        Quantity: 30
-
-- type: entity
-  parent: SolutionLarge
-  id: SolutionWool
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: wool
-
-- type: entity
-  abstract: true
-  parent: [BaseMobRuminant, BaseSlicingRefinable]
-  id: MobSheepBase
-  name: sheepBase
-  description: A sheep.
-  components:
-  - type: Sprite
-    drawdepth: Mobs
-    layers:
-    - state: sheep_bare
-      map: [ "enum.DamageStateVisualLayers.Base" ]
-      visible: true
-      sprite: Mobs/Animals/sheep.rsi
-    # this wooly layer relates to the shearable component.
-    - state: sheep_wool
-      map: [ "wooly" ]
-      visible: true
-      sprite: Mobs/Animals/sheep.rsi
-  - type: GenericVisualizer
-    visuals:
-      enum.ShearableVisuals.Shearable:
-        wooly:
-          True: {visible: true}
-          False: {visible: false}
-      enum.MobStateVisuals.State:
-        wooly:
-          Alive: {state: sheep_wool}
-          Dead: {state: sheep_wool_dead}
-          Critical: {state: sheep_wool_dead}
-  - type: Fixtures
-    fixtures:
-      fix1:
-        shape:
-          !type:PhysShapeCircle
-          radius: 0.35
-        density: 150
-        mask:
-        - MobMask
-        layer:
-        - MobLayer
-  - type: Tag
-    tags:
-    # let moths eat wool directly
-    - ClothMade
-    - DoorBumpOpener
-    - Sheep
-  - type: Reproductive
-    partnerWhitelist:
-      tags:
-      - Sheep
-    offspring:
-    - id: MobSheep
-  - type: ReproductivePartner
-  - type: Appearance
-  - type: DamageStateVisuals
-    states:
-      Alive:
-        Base: sheep_bare
-      Critical:
-        Base: sheep_dead
-      Dead:
-        Base: sheep_dead
-  - type: SolutionManager
-    solutions:
-    - SolutionUdderSheep
-    - SolutionWoolSheep
-  - type: Udder
-    reagentId: MilkSheep
-    quantityPerUpdate: 25
-    growthDelay: 20
-  - type: ExaminableHunger
-  - type: Wooly
-  - type: Shearable
-    targetSolutionName: wool
-    shearedProductId: MaterialCotton1 # Cotton is spawned because there is no wool item.
-    solutionPerProduct: 2.5 # 1 Cotton contains 2.5 Fibre, therefore this is the same.
-    toolQuality: Shearing
-    shearableMarkupText: sheep-shearable-examine-markup
-    unShearableMarkupText: sheep-not-shearable-examine-markup
-  - type: Edible
-    destroyOnEmpty: false
-    solution: wool
-    requiresSpecialDigestion: true
-    requireDead: false
-  - type: ToolRefinable
-    refineResult:
-    - id: FoodMeat
-      amount: 4
-  - type: Grammar
-    attributes:
-      gender: female # Here because of UdderComponent
-  - type: Speech
-    speechSounds: Sheep
-    speechVerb: Sheep
-  - type: Vocal
-    emoteSounds: Sheep
-  - type: BleatingAccent
-  - type: InteractionPopup
-    successChance: 0.8 #SHEEP so FRIEND!!! HUG! SQUISHY! SOFT!
-    interactDelay: 1
-    interactSuccessString: petting-success-sheep
-    interactFailureString: petting-failure-sheep
-    interactSuccessSpawn: EffectHearts #🥰
-    interactSuccessSound:
-      collection: Sheep
-      params:
-        variation: 0.05
-  - type: Perishable
-    molsPerSecondPerUnitMass: 0.0015
-  - type: NpcFactionMember
-    factions:
-    - Passive
-  - type: HTN
-    rootTask:
-      task: RuminantCompound
-  - type: MovementSpeedModifier
-    baseWalkSpeed: 0.6
-    baseSprintSpeed: 0.8
-  - type: GuideHelp
-    guides:
-    - Chef
-    - FoodRecipes
-
-- type: entity
-  parent: SolutionUdder
-  id: SolutionUdderSheep
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: MilkSheep
-        Quantity: 25
-
-- type: entity
-  parent: SolutionWool
-  id: SolutionWoolSheep
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: Fiber
-        Quantity: 25
-
-- type: entity
-  parent: SolutionWool
-  id: SolutionWoolSheepRainbow
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: SpaceDrugs
-        Quantity: 25
-
-- type: entity
-  parent: [ MobSheepBase, SimpleMobBase ]
-  id: MobSheep
-  name: sheep
-  description: An adorable genetically engineered chemical factory producing milk and cotton.
-
-- type: entity
-  parent: MobSheep
-  id: MobSheepRainbow
-  name: rainbow sheep
-  description: A sheep; this one seems... glowy.
-  components:
-  - type: PointLight
-    radius: 1.5
-    energy: 0.5
-  - type: RgbLightController
-    layers: [ 1 ]
-  - type: Wooly
-    reagentId: SpaceDrugs
-  - type: Shearable
-    targetSolutionName: wool
-    shearedProductId: LeavesCannabisRainbow
-    solutionPerProduct: 6 # How much solution should it take to spawn 1 product?
-    toolQuality: Shearing
-    shearableMarkupText: rainbow-sheep-shearable-examine-markup
-    unShearableMarkupText: rainbow-sheep-not-shearable-examine-markup
-    verb: rainbow-sheep-shearable-verb
-  - type: SolutionManager
-    solutions:
-    - SolutionUdderSheep
-    - SolutionWoolSheepRainbow
-  - type: FlavorProfile
-    flavors:
-    - leafy
-
 # Note that we gotta make this bitch vomit someday when you feed it anthrax or sumthin. Needs to be a small item thief too and aggressive if attacked.
 - type: entity
   name: goose
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobGoose
   description: Its stomach and mind are an enigma beyond human comprehension.
   components:
@@ -1376,7 +1072,7 @@
 
 - type: entity
   name: gorilla
-  parent: [ SimpleMobBase, MobCombat ]
+  parent: [ SimpleMobBase, MobCombat, BaseMobDestructible ]
   id: MobGorilla
   description: Smashes, roars, looks cool. Don't stand near one.
   components:
@@ -1453,6 +1149,8 @@
       0: Alive
       200: Critical
       250: Dead
+  - type: SentienceTarget
+    flavorKind: station-event-random-sentience-flavor-organic
 
 - type: entity
   name: kangaroo
@@ -1460,7 +1158,8 @@
   - SimpleMobBase
   - MobCombat
   - StripableInventoryBase
-  - BaseSlicingRefinable
+  - BaseSlicingRefinableButchering
+  - BaseMobDestructible
   id: MobKangaroo
   description: A large marsupial herbivore. It has powerful hind legs, with nails that resemble long claws.
   components:
@@ -2252,7 +1951,7 @@
 
 - type: entity
   name: lizard #Weh
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobLizard
   description: A harmless dragon.
   components:
@@ -2310,7 +2009,7 @@
 
 - type: entity
   name: slug
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobSlug
   description: And they called this a lizard?
   components:
@@ -2361,7 +2060,7 @@
 
 - type: entity
   name: frog
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering]
   id: MobFrog
   description: Hop hop hop. Lookin' moist.
   components:
@@ -2433,7 +2132,7 @@
 
 # Would be cool to have some functionality for the parrot to be able to sit on stuff
 - type: entity
-  parent: [ SimpleMobBase, FlyingMobBase, BaseSlicingRefinable ]
+  parent: [ SimpleMobBase, FlyingMobBase, BaseSlicingRefinableButchering, BaseMobDestructible ]
   id: MobParrotBase
   name: parrot
   abstract: true
@@ -2520,7 +2219,7 @@
 
 - type: entity
   name: penguin
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobPenguin
   description: Their lives are constant pain due to their inner-body knees.
   components:
@@ -2567,9 +2266,6 @@
   - type: NpcFactionMember
     factions:
     - Passive
-  - type: Temperature
-    currentTemperature: 310.15
-    specificHeat: 46
   - type: TemperatureDamage
     heatDamageThreshold: 335
     coldDamageThreshold: 230
@@ -2659,7 +2355,7 @@
   # I have included a snake_hiss.ogg sound file so if you want to use that be my guest
 - type: entity
   name: snake
-  parent: [SimpleMobBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobSnake
   description: Hissss! Bites aren't poisonous.
   components:
@@ -2706,234 +2402,9 @@
   - type: Damageable
     damageModifierSet: Scale
 
-# Code unique spider prototypes or combine them all into one spider and get a
-# random sprite state when you spawn it.
-- type: entity
-  parent: [ SimpleMobBase, BaseMobHemocyanin, MobCombat, BaseSlicingRefinable, MobNightVision ]
-  id: MobSpiderBase
-  abstract: true
-  components:
-  - type: Physics
-  - type: Fixtures
-    fixtures:
-      fix1:
-        shape:
-          !type:PhysShapeCircle
-          radius: 0.35
-        density: 130
-        mask:
-        - MobMask
-        layer:
-        - MobLayer
-  - type: ToolRefinable
-    refineResult:
-    - id: FoodMeatSpider
-      amount: 2
-  - type: CombatMode
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      90: Dead
-  - type: SolutionManager
-    solutions:
-    - SolutionVenomSpider
-  - type: MeleeChemicalInjector
-    transferAmount: 1.5 # harmony change - part of tarantula buff PR
-    solution: melee
-  - type: ReplacementAccent
-    accent: xeno
-  - type: InteractionPopup
-    successChance: 0.5
-    interactSuccessString: petting-success-tarantula
-    interactFailureString: petting-failure-generic
-    interactSuccessSpawn: EffectHearts
-    interactSuccessSound:
-      path: /Audio/Animals/snake_hiss.ogg
-  - type: Puller
-    needsHands: false
-  - type: NoSlip
-  - type: Spider
-  - type: IgnoreSpiderWeb
-  - type: Bloodstream
-    bloodReferenceSolution:
-      reagents:
-      - ReagentId: CopperBlood
-        Quantity: 150
-  - type: Speech
-    speechVerb: Arachnid
-    speechSounds: Arachnid
-    allowedEmotes: ['Click', 'Chitter']
-  - type: Vocal
-    emoteSounds: UnisexArachnid
-  - type: TypingIndicator
-    proto: spider
-  - type: Tag
-    tags:
-    - DoorBumpOpener
-    - FootstepSound
-  - type: Prying # Open door from xeno.yml.
-    pryPowered: true
-    force: true
-    speedModifier: 1.5
-    useSound:
-      path: /Audio/Items/crowbar.ogg
-  - type: PassiveDamage # Slight passive regen. Assuming one damage type, comes out to about 4 damage a minute from base.yml.
-    allowedStates:
-    - Alive
-    damage:
-      types:
-        Poison: -0.07
-        Blunt: -0.03
-        Slash: -0.03
-        Piercing: -0.03
-        Heat: -0.03
-        Cold: -0.03
-        Shock: -0.03
-
-- type: entity
-  parent: [SolutionWeapon, SolutionTiny]
-  id: SolutionVenomSpider
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: SolutionRegeneration
-    generated:
-      reagents:
-      - ReagentId: Mechanotoxin
-        Quantity: 1
-
-- type: entity
-  parent: MobSpiderBase
-  id: MobSpiderAngryBase
-  abstract: true
-  components:
-  - type: NpcFactionMember
-    factions:
-      - Xeno
-  - type: InputMover
-  - type: MobMover
-  - type: HTN
-    rootTask:
-      task: SimpleHostileCompound
-  - type: GhostRole
-    makeSentient: true
-    name: ghost-role-information-giant-spider-name
-    description: ghost-role-information-giant-spider-description
-    rules: ghost-role-information-giant-spider-rules
-    mindRoles:
-    - MindRoleGhostRoleTeamAntagonist
-    # harmony start: remove ghost role raffle from spiders
-    # raffle:
-    #   settings: short
-    # harmony end
-  - type: GhostTakeoverAvailable
-
-- type: entity
-  name: tarantula
-  parent: MobSpiderBase
-  id: MobGiantSpider
-  description: Widely recognized to be the literal worst thing in existence.
-  components:
-  - type: Sprite
-    drawdepth: Mobs
-    layers:
-    - map: ["enum.DamageStateVisualLayers.Base", "movement"]
-      state: tarantula
-      sprite: Mobs/Animals/spider.rsi
-  - type: SpriteMovement
-    movementLayers:
-      movement:
-        state: tarantula-moving
-    noMovementLayers:
-      movement:
-        state: tarantula
-  - type: DamageStateVisuals
-    states:
-      Alive:
-        Base: tarantula
-      Critical:
-        Base: tarantula_dead
-      Dead:
-        Base: tarantula_dead
-  - type: MeleeWeapon
-    altDisarm: false
-    angle: 0
-    animation: WeaponArcBite
-    soundHit:
-      path: /Audio/Effects/bite.ogg
-    damage:
-      types:
-        Piercing: 6
-
-- type: entity
-  parent:
-  - MobSpiderAngryBase
-  - MobGiantSpider
-  id: MobGiantSpiderAngry
-
-- type: entity
-  name: clown spider
-  parent: [MobSpiderAngryBase, BaseSlicingRefinable]
-  id: MobClownSpider
-  description: Combines the two most terrifying things in existence, spiders and clowns.
-  components:
-    - type: Sprite
-      drawdepth: Mobs
-      layers:
-      - map: ["enum.DamageStateVisualLayers.Base"]
-        state: clown
-        sprite: Mobs/Animals/clownspider.rsi
-    - type: ToolRefinable
-      refineResult:
-      - id: MaterialBananium1
-        amount: 1
-    - type: DamageStateVisuals
-      states:
-        Alive:
-          Base: clown
-        Critical:
-          Base: dead
-        Dead:
-          Base: dead
-    - type: MobThresholds
-      thresholds:
-        0: Alive
-        180: Dead
-    - type: Spider
-      webPrototype: SpiderWebClown
-    - type: MeleeWeapon
-      altDisarm: false
-      angle: 0
-      animation: WeaponArcBite
-      soundHit:
-        path: /Audio/Effects/bite.ogg
-      damage:
-        types:
-          Piercing: 8
-    - type: FootstepModifier
-      footstepSoundCollection:
-        collection: FootstepClownFast
-    - type: Speech
-      speechVerb: Cluwne
-    - type: Bloodstream
-      bloodReferenceSolution:
-        reagents:
-        - ReagentId: Laughter
-          Quantity: 150
-- type: entity
-  name: wizard spider
-  parent: MobGiantSpider
-  id: MobGiantSpiderWizard
-  description: This spider looks a little magical
-  suffix: Wizard
-  components:
-  - type: Accentless
-    removes:
-    - type: ReplacementAccent
-      accent: xeno  #let this wizard speak
-
 - type: entity
   name: possum
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobPossum
   description: '"O Possum! My Possum!" -- Walt Whitman, 1865'
   components:
@@ -3006,7 +2477,7 @@
 
 - type: entity
   name: raccoon
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobRaccoon
   description: Trash panda!
   components:
@@ -3059,7 +2530,7 @@
 
 - type: entity
   name: fox
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobFox
   description: They're a fox.
   components:
@@ -3141,7 +2612,7 @@
 
 - type: entity
   abstract: true
-  parent: [SimpleMobBase, StripableInventoryBase]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseMobDestructible]
   id: MobCorgiBase
   name: corgi
   description: Finally, a space corgi!
@@ -3169,7 +2640,28 @@
         - MobLayer
   - type: Inventory
     speciesId: dog
-    templateId: pet
+    templateId: Corgi
+    displacements:
+      belt:
+        sizeMaps:
+          32:
+            sprite: Mobs/Pets/displacements.rsi
+            state: corgi_belt_displacement
+      ears:
+        sizeMaps:
+          32:
+            sprite: Mobs/Pets/displacements.rsi
+            state: corgi_belt_displacement
+      head:
+        sizeMaps:
+          32:
+            sprite: Mobs/Pets/displacements.rsi
+            state: corgi_head_displacement
+      mask:
+        sizeMaps:
+          32:
+            sprite: Mobs/Pets/displacements.rsi
+            state: corgi_mask_displacement
   - type: InteractionPopup
     interactSuccessString: petting-success-dog
     interactFailureString: petting-failure-generic
@@ -3189,7 +2681,7 @@
   #    state: creampie_corgi
 
 - type: entity
-  parent: [MobCorgiBase, BaseSlicingRefinable]
+  parent: [MobCorgiBase, BaseSlicingRefinableButchering]
   id: MobCorgi
   components:
   - type: DamageStateVisuals
@@ -3263,9 +2755,6 @@
     damageModifierSet: Infernal
   - type: Injurable
     damageContainer: BiologicalMetaphysical
-  - type: Temperature
-    currentTemperature: 310.15
-    specificHeat: 42
   - type: TemperatureDamage
     heatDamageThreshold: 4000 #They come from hell, so..
     coldDamageThreshold: 260
@@ -3305,7 +2794,7 @@
 
 - type: entity
   name: cat
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobCat
   description: Feline pet, very funny.
   components:
@@ -3445,12 +2934,12 @@
       types:
         Slash: 6
         Piercing: 6
-        Structural: 15
+        Structural: 6 # Secondary breaching
 
 - type: entity
   name: space cat
   id: MobCatSpace
-  parent: [MobCat, BaseSlicingRefinable]
+  parent: [MobCat, BaseSlicingRefinableButchering]
   description: Feline pet, prepared for the worst.
   components:
   - type: Sprite
@@ -3471,9 +2960,12 @@
     coldDamageThreshold: 0
   - type: Tag
     tags:
-      - DoorBumpOpener
+    - DoorBumpOpener
+    - VimPilot
   - type: MovementAlwaysTouching
-  - type: PressureImmunity
+  - type: PermanentStatusEffects
+    statusEffects:
+    - StatusEffectPressureImmunity
   - type: ProtectedFromStepTriggers
   - type: Insulated
   - type: InteractionPopup
@@ -3541,7 +3033,7 @@
 
 - type: entity
   name: sloth
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobSloth
   description: Very slow animal. For people with low energy.
   components:
@@ -3598,7 +3090,7 @@
 
 - type: entity
   name: ferret
-  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobFerret
   description: Just a silly little guy!
   components:
@@ -3880,7 +3372,7 @@
 
 - type: entity
   name: diona nymph
-  parent: [BaseMobAnimal, SimpleMobBase, StripableInventoryBase, BaseSlicingRefinable]
+  parent: [BaseMobAnimal, SimpleMobBase, StripableInventoryBase, BaseSlicingRefinableButchering, BaseMobDestructible]
   id: MobDionaNymph
   description: It's like a cat, only.... branch-ier.
   components:
@@ -3969,7 +3461,7 @@
 
 - type: entity
   name: reindeer buck
-  parent: [ SimpleMobBase, MobCombat, BaseSlicingRefinable ]
+  parent: [ SimpleMobBase, MobCombat, BaseSlicingRefinableButchering, BaseMobDestructible ]
   id: MobReindeerBuck
   description: You think it can pull a sleigh?
   components:
@@ -4063,77 +3555,3 @@
         Base: reindeer_doe_dead
       Dead:
         Base: reindeer_doe_dead
-
-- type: entity
-  parent: MobCorgiBase
-  id: MobCorgiSmart
-  name: smart corgi
-  description: An unusually smart dog.
-  components:
-  # Use corgi sprite, need to add handcuff layer
-  - type: Sprite
-    layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: corgi
-    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
-      color: "#ffffff"
-      sprite: Objects/Misc/handcuffs.rsi # Would do a custom dog handcuff sprite but unfortunately handcuffs have their overlay baked-in to the cuff itself so this is mostly filler
-      state: body-overlay-2
-      visible: false
-  - type: UserInterface
-    interfaces:
-      enum.StrippingUiKey.Key:
-        type: StrippableBoundUserInterface
-      enum.StorageUiKey.Key:
-        type: StorageBoundUserInterface
-  # Custom inventory template
-  - type: Inventory
-    speciesId: dog
-    templateId: SmartCorgi
-    displacements:
-      belt:
-        sizeMaps:
-          32:
-            sprite: Mobs/Pets/displacements.rsi
-            state: corgi_belt_displacement
-      ears:
-        sizeMaps:
-          32:
-            sprite: Mobs/Pets/displacements.rsi
-            state: corgi_belt_displacement
-      head:
-        sizeMaps:
-          32:
-            sprite: Mobs/Pets/displacements.rsi
-            state: corgi_head_displacement
-  - type: Hands # HANDS!
-    activeHandId: Right
-    hands:
-      Right:
-        location: Right
-      Left:
-        location: Left
-  - type: Puller
-  - type: Cuffable # bad dog!
-  - type: BlockWriting # dogs can't write, paws unwieldy; mouth-writing is a myth
-  - type: Stripping
-  - type: ComplexInteraction
-  # Implement custom borgi body type
-  - type: RotationVisuals
-    defaultRotation: 90
-    horizontalRotation: 180
-  - type: Grammar
-    attributes:
-      gender: epicene # Gender neutral
-      proper: true
-  - type: Tag
-    tags:
-    - VimPilot
-    - CanPilot
-    - DoorBumpOpener
-  - type: StatusIcon
-    bounds: -0.5,-0.5,0.5,0.5
-  - type: JobStatus # marks them as crew
-  - type: NpcFactionMember
-    factions:
-    - NanoTrasen

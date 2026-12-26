@@ -26,6 +26,9 @@ uplink-X4-desc = The cousin of the infamous C-4, uses experimental explosives to
 uplink-X4-bundle-name = X-4 Bundle
 uplink-X4-bundle-desc = A bag containing 4 X-4s, perfect for going all in on sabotage.
 
+uplink-foam-grenade-stinger-name = Waffle Co. Stinger Grenade
+uplink-foam-grenade-stinger-desc = Waffle Co.'s latest in deceptive weapons technology. Decieve your foes with this stealthy stinger grenade!
+
 # Ammo
 
 uplink-blood-red-carbine-ammo-name = Jailbroken Energy Cartridge
@@ -46,9 +49,6 @@ uplink-defib-name = Interdyne Defibrillator
 uplink-defib-desc = A compact defibrillator. It can be used to revive your fellow comrades, or as an effective melee weapon! You should probably throw away your acidifier if you expect to use this.
 
 # Deception
-
-uplink-syndicate-id-name = Syndicate ID card
-uplink-syndicate-id-desc = A sleek black-and-red ID card with embossed Syndicate logo and syndicate access. Does not possess any Nanotrasen access. Limited to one ID per agent.
 
 # Disruption
 
@@ -83,6 +83,9 @@ uplink-syndiedrobe-flatpack-desc = A flatpack box containing a SyndieDrobe. Slay
 
 uplink-hyposhell-name = Box of hyposhells
 uplink-hyposhell-desc = A box containing four hyposhells, shotgun shells that can hold 7u of any chemical.
+
+uplink-rifle-gattar-name = Gattar Case
+uplink-rifle-gattar-desc = Contains a Gattar, contained in an appropriately themed guitar case. Mow down your foes and then play some tunes! Uses .20 rifle ammo.
 
 # Weapons
 
