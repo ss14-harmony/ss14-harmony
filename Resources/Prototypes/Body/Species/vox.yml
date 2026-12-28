@@ -11,7 +11,7 @@
       onlyGroupWhitelisted: true
       required: false
     enum.HumanoidVisualLayers.Head:
-      limit: 2 # Imp: 4 -> 2
+      limit: 6 # Harmony: 4 -> 6
       required: false
     # Imp start
     enum.HumanoidVisualLayers.HeadSide:
@@ -58,7 +58,7 @@
       required: true
       # Imp: default: [ VoxRFootScales ]
     enum.HumanoidVisualLayers.Chest:
-      limit: 2
+      limit: 6 #Harmony: 2 -> 6
       required: false
     enum.HumanoidVisualLayers.Tail:
       limit: 1
