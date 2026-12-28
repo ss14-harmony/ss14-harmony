@@ -58,7 +58,7 @@
       required: true
       # Imp: default: [ VoxRFootScales ]
     enum.HumanoidVisualLayers.Chest:
-      limit: 6 #Harmony: 2 -> 6
+      limit: 6 # Harmony: 2 -> 6
       required: false
     enum.HumanoidVisualLayers.Tail:
       limit: 1
