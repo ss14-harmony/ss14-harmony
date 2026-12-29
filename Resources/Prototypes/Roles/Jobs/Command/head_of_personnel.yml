@@ -18,16 +18,16 @@
     #   department: Security
     #   time: 2.5h
     - !type:DepartmentTimeRequirement
-      department: Civilian
+      department: Service
       time: 8h
     # Harmony end
     - !type:DepartmentTimeRequirement
       department: Command
       time: 8h # Harmony: 2.5h -> 8h
-  weight: 20
   startingGear: HoPGear
   icon: "JobIconHeadOfPersonnel"
   supervisors: job-supervisors-captain
+  guides: [ Command ] # TODO: should have a more specific guidebook page instead of using the department itself
   access:
   - Command
   - HeadOfPersonnel

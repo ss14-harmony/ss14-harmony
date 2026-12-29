@@ -2,7 +2,6 @@
   name: syndiroach
   id: MobMothSyndy
   parent: MobMothroach
-  suffix: Harmony
   description: Explosive mothroach. # Harmony change - moth -> mothroach
   components:
   - type: Sprite
@@ -19,6 +18,8 @@
     allowMovement: true
     description: ghost-role-information-SyndiRoach-description
     rules: ghost-role-information-SyndiRoach-rules
+    mindRoles:
+    - MindRoleGhostRoleTeamAntagonist
     raffle:
       settings: default
   - type: GhostTakeoverAvailable

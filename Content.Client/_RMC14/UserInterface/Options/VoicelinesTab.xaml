@@ -10,7 +10,7 @@
                 <CheckBox Name="RMCVoicelinesYourself" Text="{Loc 'rmc-ui-audio-voicelines-yourself'}" Margin="0 0 0 5" />
                 <CheckBox Name="RMCEmotesYourself" Text="{Loc 'rmc-ui-audio-emotes-yourself'}" Margin="0 0 0 5" />
                 <Label Text="{Loc 'rmc-ui-voicelines'}"
-                       FontColorOverride="{x:Static s:StyleNano.NanoGold}"
+                       FontColorOverride="gold"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="RMCVoicelinesArachnid" Text="{Loc 'rmc-ui-audio-voicelines-arachnid'}" Margin="0 0 0 5" />
                 <CheckBox Name="RMCVoicelinesDiona" Text="{Loc 'rmc-ui-audio-voicelines-diona'}" Margin="0 0 0 5" />
@@ -27,7 +27,7 @@
                 <CheckBox Name="RMCVoicelinesSkrell" Text="{Loc 'rmc-ui-audio-voicelines-skrell'}" Margin="0 0 0 5" /> --> <!--Harmony, No Rodentia, Feroxi, or Skrell-->
                 <CheckBox Name="RMCVoicelinesVox" Text="{Loc 'rmc-ui-audio-voicelines-vox'}" Margin="0 0 0 5" /> <!--Harmony, add Vox-->
                 <Label Text="{Loc 'rmc-ui-emotes'}"
-                       FontColorOverride="{x:Static s:StyleNano.NanoGold}"
+                       FontColorOverride="gold"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="RMCEmotesArachnid" Text="{Loc 'rmc-ui-audio-emotes-arachnid'}" Margin="0 0 0 5" />
                 <CheckBox Name="RMCEmotesDiona" Text="{Loc 'rmc-ui-audio-emotes-diona'}" Margin="0 0 0 5" />
