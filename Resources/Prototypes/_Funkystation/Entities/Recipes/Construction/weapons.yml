@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2025 mkanke-real <mikekanke@gmail.com>
+#
+# SPDX-License-Identifier: MIT
+
+- type: construction
+  name: construction-improvised-energy-sword-name # Harmony
+  id: Tsword
+  graph: Tsword
+  startNode: start
+  targetNode: tsword
+  category: construction-category-weapons
+  description: construction-improvised-energy-sword-desc # Harmony
+  icon: { sprite: _Funkystation/Objects/Weapons/Melee/improvised_esword.rsi, state: icon }
+  objectType: Item
