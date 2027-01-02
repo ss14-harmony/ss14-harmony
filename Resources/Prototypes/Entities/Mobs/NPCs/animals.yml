@@ -753,9 +753,9 @@
     damage:
       types:
         Piercing: 5
-  - type: Item
-    size: Normal
-    sprite: Mobs/Animals/grenadepenguin.rsi
+#  - type: Item # Harmony Change - Grenade penguins are no longer able to be picked up
+#    size: Normal
+#    sprite: Mobs/Animals/grenadepenguin.rsi # Harmony change end
   - type: TriggerOnUse
   - type: TimerTrigger
     delay: 10
