@@ -126,7 +126,7 @@
 
 - type: listing
   id: UplinkProximityMine
-  name: uplink-proximity-mine-name
+  name: uplink-proximity-mine-name-harmony # Harmony Change - Unjoblock Wet floor sign mines
   description: uplink-proximity-mine-desc
   productEntity: WetFloorSignMineExplosive
   discountCategory: rareDiscounts
@@ -135,15 +135,16 @@
   cost:
     Telecrystal: 5 # was 4, with my buff made it 5 to be closer to minibomb -panzer
   categories:
-  - UplinkJob
+# - UplinkJob # Harmony Change - Unjoblock Wet floor sign mines
+  - UplinkExplosives # Harmony Change - Unjoblock Wet floor sign mines
   conditions:
   - !type:BuyerJobCondition
-    whitelist:
-    - Janitor
+#    whitelist: # Harmony Change - Unjoblock Wet floor sign mines
+#    - Janitor # Harmony Change - Unjoblock Wet floor sign mines
   - !type:BuyerWhitelistCondition
     blacklist:
       components:
-      - SurplusBundle
+      - SurplusBundle 
 
 - type: listing
   id: UplinkSyndicateSpongeBox
