@@ -62,6 +62,20 @@
         - ItemMask
         restitution: 0.3
         friction: 0.2
+# Begin Harmony throwable kitchen knife
+  - type: EmbeddableProjectile
+    sound: /Audio/Weapons/star_hit.ogg
+    offset: -0.15,0.0
+    removalTime: 1.5
+  - type: LandAtCursor
+  - type: DamageOtherOnHit
+    ignoreResistances: true
+    damage:
+      types:
+        Slash: 10
+  - type: ThrowingAngle
+    angle: 225
+# End Harmony throwable kitchen knife
 
 - type: entity
   name: butcher's cleaver
